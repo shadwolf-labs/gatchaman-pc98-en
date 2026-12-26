@@ -1,0 +1,34 @@
+# Trial wording, not a finished translation. Japanese <tab> English <tab> (optional) only in this file. "|" = new line
+ナレーション	Narrator
+防衛軍隊長	Defense Captain
+南部博士	Dr. Nambu
+健	Ken
+悪の組織、ギャラクターが作り出した|怪獣メカ、タートルキングは、|各地のウラン貯蔵庫を襲撃し、|ウランを集めていた。	Turtle King, a monster mecha built|by the evil Galactor, was raiding|uranium depots all over the world|and carrying off the uranium.
+「また現れやがった。あれが、|カメロボットだ。やつは、|ウラン貯蔵庫をねらっているぞ。|砲撃開始！」	"There it is again! That's the|turtle robot. It's after the|uranium depot. Open fire!"
+地球のエネルギーは有限である。|人類は優れた科学力を持って、|石油に代わるエネルギーとして|ウランの有効利用を研究開発していた。	Earth's energy won't last forever.|Mankind had turned its science to|uranium, as the fuel to take the|place of oil.
+はじめから	New Game
+つづきから	Continue
+オープニング	Opening
+ゲーム終了	Quit
+大鷲の健	Ken the Eagle
+ギャラクター戦闘員	Galactor Soldier
+羽根手裏剣	Feather Shuriken
+爆弾	Bomb
+パンチ	Punch
+ブーメランナイフ	Boomerang Knife
+バードラン	Birdrang
+竜巻ファイター	Tornado Fighter
+の攻撃	 attacks!	BTLMES.DAT:0
+に	: 	BTLMES.DAT:1
+のダメージを与えた	 damage!	BTLMES.DAT:2
+を倒した！！	 is down!	BTLMES.DAT:5
+は攻撃をかわした	 dodged!	BTLMES.DAT:13
+出撃するキャラクタを選んでください	Choose who will fight.
+攻撃方法をセレクトしてください	Choose how to attack.
+「俺を本気で怒らせるなよ。」	"Don't make me angry."
+セーブしますか？|（Ｙｅｓ／Ｎｏ）|	Save the game?|(Yes / No)|
+データ０にセーブ	Save to Slot 0
+データ１にセーブ	Save to Slot 1
+データ２にセーブ	Save to Slot 2
+ゲームを終了する	Quit the Game
+ゲームへ戻る	Back to the Game

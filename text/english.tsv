@@ -1,0 +1,2034 @@
+# PLACE <tab> English: see tools/build.py. Style: docs/GLOSSARY.md
+# --- title menu, saving
+SC_001:0	New Game
+SC_001:9	Continue
+SC_001:18	Opening
+SC_001:28	Quit
+SC_117:916	Save the game?|(Yes / No)|
+SC_117:950	Save to Slot 0
+SC_117:962	Save to Slot 1
+SC_117:974	Save to Slot 2
+SC_117:986	Quit the Game
+SC_117:998	Back to the Game
+SC_117:1031	Saving to Slot 0.
+SC_117:1047	Saved to Slot 0.
+SC_117:1064	Saving to Slot 1.
+SC_117:1080	Saved to Slot 1.
+SC_117:1097	Saving to Slot 2.
+SC_117:1113	Saved to Slot 2.
+SC_117:1141	Returning to the game.
+# --- speakers
+SC_110:41	Ken
+SC_110:46	Narrator
+SC_110:56	Defense Captain
+SC_110:65	Director Anderson
+SC_110:77	Dr. Nambu
+SC_110:85	Nation A Delegate
+SC_110:93	Nation B Delegate
+SC_110:101	Nation C Delegate
+SC_111:7	Joe
+SC_111:14	Jun
+SC_111:21	Jinpei
+SC_111:27	Ryu
+SC_111:50	Turtle King Captain
+SC_111:63	Berg Katse
+SC_111:74	Galactor Soldier
+# --- SC_110
+SC_110:143	Turtle King, a monster mecha built by the evil Galactor, was raiding uranium depots everywhere and stealing the uranium.
+SC_110:216	"There it is again! That's the turtle robot. It's after the uranium depot. Open fire!"
+SC_110:294	Earth's energy will not last forever. So mankind turned its finest science to uranium, the fuel that would take the place of oil.
+SC_110:363	But even the energy of the future, used wrongly, can destroy the Earth.
+SC_110:404	A monster robot that stole uranium plunged the whole world into terror.
+SC_110:446	At the International Science Organization, the ISO, delegates of every nation were called together to deal with the emergency.
+SC_110:519	"We are using all the science we have to develop clean energy as fast as we can."
+SC_110:558	"But uranium that was meant to serve world peace has been stolen by a monster robot."
+SC_110:607	"This can only be the work of someone who wants to stop our efforts for peace."
+SC_110:653	"Director Anderson, who are these people?"
+SC_110:694	"I'm sorry to say that even our best agents could not find out."
+SC_110:743	"That monster robot is sure to come back!"
+SC_110:780	"We can't just leave it at that. Something has to be done!"
+SC_110:830	"But as things stand, we have no idea who..."
+SC_110:866	"I know who they are."
+SC_110:887	"Dr. Nambu? You know?"
+SC_110:919	"They are called Galactor."
+SC_110:945	"Galactor?"
+SC_110:966	"Did you say Galactor?"
+SC_110:990	"Yes. My research shows a group with terrifying scientific power, bent on conquering the world."
+SC_110:1044	"I see. And where is this Galactor, Dr. Nambu?"
+SC_110:1087	"That is still unknown. We must now search them out in secret."
+SC_110:1139	"Even our best agents couldn't do it. Nobody can track them down!"
+SC_110:1190	"Someone can!"
+SC_110:1207	"And who is that?"
+SC_110:1227	"Sometimes they are five, sometimes they are one. White shadows that steal up unseen. They are the Science Ninja Team!!"
+SC_110:1317	"This is Nambu. Gatchaman, come in."
+SC_110:1438	"This is Gatchaman. Go ahead."
+SC_110:1463	"Our radar has picked up a suspicious flying object heading north."
+SC_110:1502	"Doctor! Is it that monster robot?"
+SC_110:1534	"Yes, I am sure of it. G-1, gather! God Phoenix, launch!"
+SC_110:1583	"Roger. Bird, Go!!"
+SC_110:1719	"Time to combine!"
+SC_110:1892	"Ken the Eagle, G-1 of the Science Ninja Team. Also known as Gatchaman."
+SC_110:2092	"Joe the Condor, G-2 of the Science Ninja Team."
+SC_110:2291	"Jun the Swan, G-3 of the Science Ninja Team."
+SC_110:2481	"Jinpei the Swallow, G-4 of the Science Ninja Team."
+SC_110:2700	"Ryu the Owl, G-5 of the Science Ninja Team."
+# --- SC_111
+SC_111:89	The Science Ninja Team: young ninja for justice, brought together by Dr. Nambu to crush Galactor's plan to rule the world.
+SC_111:152	Their mission: to search out Galactor's secret bases all over the world and find its headquarters.
+SC_111:288	"Our first mission at last. Let's do this, everyone."
+SC_111:329	"All right, let's combine!"
+SC_111:353	"I'm itching for a fight."
+SC_111:379	"Careful, everybody."
+SC_111:407	"Finally, it's our turn!"
+SC_111:436	"I'll show y'all some real flyin'."
+SC_111:480	And so Gatchaman and the Science Ninja Team joined their machines, G-1 to G-5, into one.
+SC_111:540	"The object that seems to be the monster robot is gone from our radar. But this is Galactor. Do not let down your guard."
+SC_111:597	"The monster robot is a giant turtle. It has already killed many ordinary people."
+SC_111:650	"I can't forgive that. A turtle freak, huh? When we find it, I'll ram a Bird Missile down its throat."
+SC_111:707	"No. Fighting is not the Science Ninja Team's mission."
+SC_111:737	"Your mission is to find Galactor's headquarters. Do nothing rash, Joe."
+SC_111:795	"..."
+SC_111:812	"Gatchaman. You lead the Science Ninja Team. Take great care never to lose sight of your mission."
+SC_111:883	"Yes, sir."
+SC_111:900	"Good luck, Science Ninja Team."
+SC_111:954	"Our mission is to find Galactor's headquarters."
+SC_111:1023	"We're almost there. Stay alert."
+SC_111:1060	"Galac-junk? With a name like that, how tough can they be?"
+SC_111:1104	"Not junk. Galactor."
+SC_111:1145	"First job, and we're huntin' a turtle! Urashima Taro'd be plumb ashamed of us. Reckon the Dragon Palace is next? Ha ha ha!"
+SC_111:1237	"You do understand, Captain? If we are to have overwhelming power, we must have mighty weapons."
+SC_111:1293	"I am collecting uranium for the nuclear missiles as planned. Soon we'll have enough to build the weapon you desire."
+SC_111:1371	"Splendid. The undersea carrier is nearly ready for the nuclear test. The missiles lack only their uranium."
+SC_111:1439	"Quite so, sir. The test will not fail. Leave the uranium to me."
+SC_111:1501	"Captain, something strange is coming this way."
+SC_111:1531	"Ignore it. We'll escape into the sea."
+SC_111:1560	"Yes, sir!"
+# --- SC_112
+SC_112:80	"Don't see no turtle 'round here."
+SC_112:131	"Keep looking. Nothing on the radar?"
+SC_112:173	"Where'd that damn turtle go?"
+SC_112:212	"Nothing on the radar."
+SC_112:245	"The turtle monster got scared of the great Jinpei and ran for it!"
+SC_112:317	"Well now, where'd it get to?"
+SC_112:351	"Hey, looky there. The sea's all bubblin'."
+SC_112:420	"So the turtle dove into the sea. All right, we need to be careful here."
+SC_112:486	"What, the turtle ran away? Some monster."
+SC_112:537	"You'd really love to fight that robot and look cool too, wouldn't you, Ken?"
+SC_112:584	"Well, sure, Jun, I'd like to land one good... Hey! Cut it out!"
+SC_112:625	"Hee hee..."
+SC_112:651	"Aren't we gonna chase it?"
+SC_112:704	"What'll it be, Ken?"
+SC_112:726	"Let's wait and see for a while."
+SC_112:758	"Hey, radar says it's headin' due north."
+SC_112:798	"Okay, Ryu. Take us down."
+SC_112:821	"Roger."
+# --- SC_113
+SC_113:46	"Here we go, divin'. Hang on tight."
+SC_113:97	"What pretty fish!"
+SC_113:121	"This is no time for fish-watching."
+SC_113:154	"Keep goin' straight ahead?"
+SC_113:170	Do as Ryu suggests?|(Yes / No)|
+SC_113:217	"Lotta rocks here. All right if I go around?"
+SC_113:294	"That's some big kelp. Never saw any this size back home. Go through it?"
+SC_113:395	"What's that smoke? Could be the monster's trail. Wanna go look?"
+SC_113:478	"Looks like that turtle dug this here hole. Do we keep on after it?"
+SC_113:524	Do as Ryu suggests?|(Yes / No)
+SC_113:571	"Following it into that hole looks dangerous, but we can't lose it now. We're counting on you, Ryu."
+SC_113:631	"All righty. In we go."
+# --- SC_114
+SC_114:55	"The turtle monster came through here, all right!"
+SC_114:92	"Be careful. The rock is loose. It could come down on us."
+SC_114:139	"Take it slow, Ryu."
+SC_114:164	"Sure thing."
+SC_114:187	"Whoa, cave-in! I'm dodgin' right."
+SC_114:212	Go with Ryu's call?|(Yes / No)|
+SC_114:250	"There's another! Dodgin' left."
+SC_114:312	"Uh-oh! No time. I'm goin' straight through!"
+SC_114:381	"Whew, we made it."
+SC_114:419	"Good grief. If it weren't for my flyin', we'd be flat as pancakes."
+SC_114:482	"That was a close one. Just scraped by."
+SC_114:544	"Hey, Ryu! Watch where you're flying!"
+SC_114:600	"We've taken a lot of damage. If this goes on, even the God Phoenix is in trouble."
+SC_114:683	"Yikes! We're gonna fall apart before we ever catch that turtle!"
+SC_114:808	"There's the exit at last. Where's the turtle?"
+# --- SC_115
+SC_115:67	"Go on, smash it all! Take every last bit of uranium!!"
+SC_115:158	"The turtle's attacking a uranium depot again."
+SC_115:203	"Damn. It's having the time of its life. I can't watch this any more. Ryu! Get us in close."
+SC_115:278	"Wait!"
+SC_115:295	"What?"
+SC_115:313	"Are you disobeying orders, Joe?"
+SC_115:339	"Depends on the time and place. Listen, I'll put a Bird Missile in that thing and finish it off."
+SC_115:405	"Our mission is to watch the monster robot and find Galactor's headquarters.
+SC_115:446	Ryu, get away before they spot us."
+SC_115:481	"I don't like it. Lost your nerve, Ken?"
+SC_115:518	"What did you say?!"
+SC_115:537	"Ken, the monster robot is flying toward the city."
+SC_115:582	"What? Oh no."
+SC_115:602	"This is bad. The city's in danger!"
+SC_115:626	"Innocent people will be killed."
+SC_115:662	"What do we do, Ken? If it uses its laser there, it'll wipe out the city."
+SC_115:716	"Whoa! That laser could take out the God Phoenix in one shot!"
+SC_115:769	"This is awful. We gotta stop that laser."
+# --- SC_116
+SC_116:46	"Makes me so mad I could cry. Can't we do nothin', Ken?"
+SC_116:91	"I wanna cry, too. Sniff."
+SC_116:124	"Ken, what do we do?"
+SC_116:146	"I'm through taking your orders, Ken. I'm firing a Bird Missile."
+SC_116:218	"Don't get in my way."
+SC_116:238	"Ryu, take us in close."
+SC_116:266	"That's more like it, Ken. Now you're talking."
+SC_116:299	"Don't get ahead of yourself, Joe. We're only going to smash its laser eye."
+SC_116:347	"That's good enough for me."
+SC_116:371	"All right. First, two of us will slip in through the robot's air vent."
+SC_116:418	"Ahem. At last! This is a job for the 18th master of Iga ninjutsu, the great Jinpei the Swallow."
+SC_116:476	"You're not coming. We're getting the stolen uranium back, and it could cost our lives. I'll be one of the two."
+SC_116:532	"And I'm the other one."
+SC_116:555	"Not so fast. Dangerous materials are my job, so the other one is me. Sorry, Joe."
+SC_116:620	"Hmph!"
+SC_116:637	"You just wanna be alone with Ken."
+SC_116:670	"Why, you... Jinpei!"
+SC_116:691	"We stop the enemy's laser and get the uranium back. Jun, bring the Geiger counter."
+SC_116:757	"With this, we can find where the uranium is."
+# --- SC_117
+SC_117:41	"Bird, Fly!"
+SC_117:69	To destroy the laser of the raging Turtle King, Ken and Jun stole inside the mecha.
+SC_117:119	Can they recover the uranium? Can they come back alive?|Go, Gatchaman!|Fight, Science Ninja Team!
+SC_117:253	"This must be the computer room."
+SC_117:288	"Hey! Who are you?!"
+SC_117:357	"Let's get this done before they notice us. First, shut down the laser circuit. Can you do it from the computer?"
+SC_117:429	"I'll try."
+SC_117:462	"Give me a moment."
+SC_117:481	Jun went to the computer console to stop the laser.
+SC_117:518	But a Galactor computer was not easy to operate.
+SC_117:583	"It's not working. What do we do, Ken?"
+SC_117:616	"It's all right. Stay calm."
+SC_117:663	"This is it. Almost there."
+SC_117:691	"Well? Can you do it?"
+SC_117:728	"Ken, look. This is the inside of the monster."
+SC_117:773	"You did it, Jun. So there are two shutters. Let's try the laser room first. Better to go there ourselves."
+SC_117:850	"I can't shut it down from here. Let's do the laser first and look for the uranium later."
+# --- battle
+CHR:0	Ken the Eagle
+CHR:1	Joe the Condor
+CHR:2	Jun the Swan
+CHR:3	Jinpei the Swallow
+CHR:4	Ryu the Owl
+CHR:5	God Phoenix
+CHR:6	Red Impulse Leader
+CHR:7	Red Impulse Masaki
+CHR:8	Red Impulse Onishi
+CHR:15	Galactor Soldier
+BTLMES:0	 attacks!
+BTLMES:1	: 
+BTLMES:2	 damage!
+BTLMES:5	 is down!
+BTLMES:13	 dodged!
+BTLMES:10	Choose who will fight.
+BTLMES:11	Choose how to attack.
+# --- SC_120
+SC_120:61	"What is that?"
+SC_120:83	"It seems to be circling us, sir."
+SC_120:112	"Impudent pests. Just watch. I'll shoot them down with Turtle King's mighty laser."
+SC_120:171	"It needs ten minutes to charge, sir."
+SC_120:207	"Then hurry! Set it to automatic tracking."
+SC_120:278	"Careful. Don't let them see us."
+SC_120:301	Where do you want to go?
+SC_120:312	1. Room A
+SC_120:321	2. Storeroom
+SC_120:329	3. Laser Room
+SC_120:342	4. Computer Room
+# --- SC_121
+SC_121:87	"There should be another area behind this room, but lasers are blocking the way."
+SC_121:153	"This can wait. Let's hurry to the laser room."
+SC_121:193	"I'll try throwing a Feather Shuriken."
+SC_121:284	"Burned to a crisp. We can't get through here."
+SC_121:329	"The lasers are off. Good, let's go."
+SC_121:369	"With the laser shut down, we can get through here, too."
+# --- SC_122
+SC_122:64	"So this is the armory. Any sign of uranium, Jun?"
+SC_122:121	"No reading here."
+SC_122:157	"I wish we could take these weapons home. If we get the God Phoenix over here, I'll steal the lot."
+SC_122:221	"That's a lot of weapons and ammo. Galactor is going to be a tough enemy."
+# --- SC_123
+SC_123:67	"This is the laser room."
+SC_123:106	"It looks like it's charging. They may be aiming at the God Phoenix."
+SC_123:166	"How do we shut this down? I have no idea."
+SC_123:222	"We can't just blow it up. I guess the computer is the only way to stop it."
+SC_123:284	"Let's go back to the computer room. I'll give it another try."
+SC_123:345	"Good, it's stopped."
+SC_123:373	"I hope the God Phoenix is all right."
+SC_123:412	"Don't worry, Ryu will dodge it."
+SC_123:439	"Now for the uranium."
+SC_123:473	"It doesn't seem to be in this area."
+SC_123:517	"Let's go on and search the other area."
+SC_123:549	"The laser's off, so we should be able to get past the shutters."
+# --- SC_124
+SC_124:70	"The computer room. What now?"
+SC_124:113	"You have to hand it to Galactor's scientists."
+SC_124:155	"We know what it looks like inside, but what do we do next? Let's keep searching, anyway."
+SC_124:228	"Jun, stay calm and think. There must be a way to stop the laser from here."
+SC_124:286	"All right, stopping the laser. I wonder if I can."
+SC_124:419	"Is it controlled from here? I'm not sure."
+SC_124:559	"I don't know. What should I do?"
+SC_124:617	"Jun, couldn't you work it from this board over here?"
+SC_124:667	"I don't know. What do I do?"
+SC_124:732	"Jun, maybe you can do it from this board over here?"
+SC_124:790	"This is it! It was on a different system. It's all right now. I can stop the laser."
+SC_124:870	"Good. Let's go make sure."
+SC_124:897	"That took a while. Let's hurry."
+# --- SC_125, 126
+SC_125:29	"Let's take it slow."
+SC_125:44	Where do you want to search?
+SC_125:56	1. Back to Room A
+SC_125:68	2. Room B
+SC_125:77	3. Engine Room
+SC_125:86	4. Hatch
+SC_126:47	Search the previous area again?|(Yes / No)|
+SC_126:101	"Let's get on and search the next area."
+SC_126:133	"Galactor must have noticed us long ago. We have to hurry."
+# --- SC_127
+SC_127:54	"No laser shutter on this room."
+SC_127:104	"Is this the cockpit? Or maybe the command room."
+SC_127:141	"This leads to the neck, up front. It's probably the cockpit."
+SC_127:180	"Jun, any sign of uranium?"
+SC_127:219	"Yes. So this is where they brought it. What do we do?"
+SC_127:262	Storm the cockpit?|(Yes / No)|
+SC_127:330	"It's locked from inside. The door won't open. Let's think of something."
+SC_127:405	"It's locked from inside. We need to find a way to open the door."
+SC_127:467	"We're airborne. If we storm in and it crashes, we're in trouble."
+SC_127:524	"We know where the uranium is. Let's call the others.|If we take them all at once, they can't put up a fight."
+# --- SC_128
+SC_128:54	"The engine room. I thought it ran on uranium, but..."
+SC_128:109	"So they didn't steal the uranium to power the mecha."
+SC_128:162	"If they aren't using it here, what did they steal it for? You don't think..."
+SC_128:223	"It could be a nuclear bomb. I wouldn't put it past Galactor."
+SC_128:269	"I'll never let them do that. We're getting that uranium back."
+SC_128:314	"It can serve peace, or it can make bombs. Whoever gets the uranium decides. This is one fight we can't lose."
+# --- SC_129
+SC_129:50	"What a big hatch. Even the God Phoenix could get in through here."
+SC_129:105	"So this is how the machines that stole the uranium got in and out."
+SC_129:260	"Ryu, can you hear me? I'm opening the hatch in the turtle's belly. Come on in."
+SC_129:326	"Hey, Ken. Won't that stir up a real ruckus?"
+SC_129:369	"All the better. With trouble on board, they'll have no time to steal uranium, and the city will be safe for a while."
+SC_129:443	"I get it."
+SC_129:463	"And we've found the uranium. But it's in the cockpit. I want us all to attack at once. Get over here."
+SC_129:551	"Be right there, Big Brother! Is Sis okay, too?"
+SC_129:589	"I'm fine. Be careful, Jinpei."
+SC_129:736	"Ain't that just the prettiest flyin' you ever saw?"
+SC_129:773	"Watch where you're going, Ryu!"
+SC_129:814	"See? What did I tell you?"
+SC_129:842	"Aw, a little bump don't hurt none. You hush up and watch, kid."
+# --- SC_130
+SC_130:85	"So you're both in one piece."
+SC_130:158	"Good, everyone's here."
+SC_130:187	"The laser's off, right? Thank Jun for that."
+SC_130:224	"Oh, I only managed because Ken showed me the right board. Thank Ken."
+SC_130:274	"Ooh, look at you two lovebirds!"
+SC_130:309	"The uranium's in the cockpit? Lousy place for it. But we're not going home empty-handed."
+SC_130:382	"The uranium is in the turtle's head."
+SC_130:418	"No problem. Leave it to the great Jinpei! You shoulda brought me in the first place."
+SC_130:480	"If we know where it is, let's grab it and git. A turtle's belly ain't no place to hang around."
+SC_130:555	"What are you babbling about? You brats there, don't move!"
+SC_130:633	"Ngh! They've surrounded us."
+SC_130:660	"Well, look who's here. Guess we've got no choice but to fight."
+SC_130:712	"Looks that way."
+SC_130:736	"Here we go."
+SC_130:758	"So these are the Galac-junks? They look like wimps, all right."
+SC_130:801	"So it's up to me after all, huh? Can't be helped. Let's give 'em what for."
+SC_130:863	"You reckless brats dare sneak into Turtle King, the pride of Galactor?
+SC_130:910	Before I kill you all, I'll at least hear your names."
+SC_130:946	"Sometimes five, sometimes one. White shadows that steal up unseen."
+SC_130:995	"The shadow warriors of justice: the Science Ninja Team!"
+SC_130:1023	"And my name is Gatchaman!"
+SC_130:1051	"Gatchaman, you say?"
+# --- SC_131
+SC_131:61	"Gatchaman, was it? You won't have your way here! I'll cut the whole hatch loose and blow it up!"
+SC_131:114	"Switch on!"
+SC_131:155	"Oh no. Get out, everyone!"
+SC_131:191	"If we're only falling, what's the rush?|
+SC_131:223	Waaah!"
+SC_131:245	"Wake up, Jinpei. He said he'd blow up the hatch, didn't he? Move it!"
+SC_131:305	"Yikes, that's right! Ryu, get the God Phoenix out of here!"
+SC_131:350	"I'm workin' on it! Pipe down a minute!"
+# --- SC_132
+SC_132:114	"Looks like we made it."
+SC_132:213	"We didn't get the uranium. We can't back off now. First we ask Dr. Nambu for permission. Then we attack."
+SC_132:301	"Dr. Nambu, please give us permission to attack Turtle King."
+SC_132:346	"Hey, that Turtle King is coming at us. We're not going to turn tail and run, are we?"
+SC_132:419	"That was close. Galactor really is the Science Ninja Team's enemy."
+SC_132:471	"They really blew it up! Dirty rats. I'll get you for that!"
+SC_132:523	"Phew, that was a close shave. So, Jinpei, how 'bout that flyin'?"
+SC_132:570	"Eh, not bad."
+SC_132:606	"Very well, everyone. Do your utmost. The uranium worries me, but once the mecha is beaten, we can find a way to recover it."
+SC_132:677	"Roger. The uranium is in the head, so be careful of the head when you attack."
+# --- SC_133
+SC_133:88	"Turtle King's falling into the sea."
+SC_133:169	"The uranium is still in there. Let's dive and get it back."
+SC_133:224	"Dr. Nambu, we're going to recover Turtle King's head. The uranium is inside."
+SC_133:283	"So much for it leading us to their headquarters."
+SC_133:322	"And finding Galactor's headquarters was our mission. What a shame."
+SC_133:381	"The turtle's coming apart! Now it really is Galac-junk."
+SC_133:438	"All that size, and it was a weaklin' after all."
+SC_133:484	"Just like you, Ryu."
+SC_133:510	"What'd you say?!"
+SC_133:541	"Very well. Good luck."
+# --- SC_140
+SC_140:86	The Science Ninja Team won its fight with Turtle King. But Turtle King sank into the sea with the uranium still inside.
+SC_140:147	The Science Ninja Team dove to recover the uranium.
+SC_140:224	"Jun, set the God Phoenix's radar to detect radiation."
+SC_140:265	"If the uranium is in the sunken mecha, you should be able to pick up its radiation."
+SC_140:316	"Roger. Switching the radar to radiation detection."
+SC_140:381	"Anything, Jun?"
+SC_140:413	"Well?"
+SC_140:462	"That's strange."
+SC_140:489	"I have a reading. But it's moving."
+SC_140:529	"Treasure hunting on the sea floor in the God Phoenix. I could get used to this!"
+SC_140:578	"I'm sure this is 'bout where Turtle King went down."
+SC_140:649	"Moving? You mean Turtle King is?"
+SC_140:685	"What, so we never really finished it off?"
+SC_140:726	"No. Turtle King itself is on the radar. But the uranium reading is moving."
+SC_140:791	"Then someone's running off with it. All right, after them."
+SC_140:833	"That's strange. The reading is moving away."
+SC_140:871	"What's that mean? Is the tide carrying off the uranium?"
+SC_140:914	"What's goin' on?"
+SC_140:972	"Dr. Nambu, come in, please. The enemy seems to be escaping with the uranium."
+SC_140:1033	"Damn it. Where are they off to? If we don't catch up soon, they'll get away."
+SC_140:1088	"They must be running to their headquarters. Let's follow them."
+SC_140:1132	"All right! They won't get away from us."
+SC_140:1160	"A game o' tag on the sea floor, huh."|
+SC_140:1238	"All right, after them. Jun, keep your eyes on the radar."
+SC_140:1306	"Looks like they'll show us the way to their base."
+SC_140:1342	"It's all right, we can still catch up."
+SC_140:1375	"Underwater, huh? Maybe it's time for my Helibuggy!"
+SC_140:1419	"All righty, the chase is on!"
+SC_140:1472	"Understood. So there were survivors. Be extremely careful under water."
+SC_140:1533	"If you find their headquarters, you may give up the uranium. Bring the information back safely. Good luck, everyone."
+# --- SC_141
+SC_141:63	"Say, Jun, your radar's just pickin' up that undersea volcano."
+SC_141:108	"No, it isn't. The reading was moving. Keep going straight ahead."
+SC_141:149	Do as Jun says?|(Yes / No)|
+SC_141:198	"Did they go through this tunnel? We could go around it, but..."
+SC_141:283	"I think it's straight on from here."
+SC_141:353	"Oh dear, I think we've lost them. Maybe we should go back."
+SC_141:440	"Found them! They've stopped up ahead. Go carefully. We'll catch up in no time."
+SC_141:530	"No, we stop here. If they spot the God Phoenix, we're in trouble. Let's wait and watch."
+SC_141:604	"Why? Aren't we going after them?"
+SC_141:632	"Let's stop here. If they spot the God Phoenix, we're in trouble. We'll wait and watch."
+# --- SC_142
+SC_142:80	"What good is waiting here, Ken? You got some clever plan?"
+SC_142:152	"Hold on. We don't even know yet if this is their headquarters."
+SC_142:205	"And when they move, we just tag along behind? That's not my style."
+SC_142:260	"The reading still isn't moving."
+# the original shows Ken's name here, but the words are Jinpei's
+SC_142:295	"Want me to go take a look?"
+SC_142:358	"Is this their headquarters, y'think?"
+SC_142:396	"What in the... It's a whirlpool!"
+SC_142:506	"It'll suck us in. Ryu, get us out of here!"
+SC_142:545	"What is this? What's going on?"
+SC_142:607	"The radar's gone wild! There's incredible radiation!"
+SC_142:647	"Could this be... a nuclear explosion?"
+SC_142:684	"Waaah! What's happening?!"
+SC_142:719	"Here we go!"
+SC_142:751	"Ryu, are you all right?"
+SC_142:775	"The stick ain't respondin'!"
+SC_142:798	"Head straight for the center of the whirlpool. It's calmer there than you'd think."
+SC_142:852	"When I say so, pull the stick back with all you've got."
+SC_142:905	"All right, here we go.|5, 4, 3, 2, 1...|GO!"
+# --- SC_143
+SC_143:94	"Yahoo! We made it!"
+SC_143:144	"Jun, show me the radar data from just now."
+SC_143:203	"Abnormal radiation and a giant whirlpool. Galactor must have set off a nuclear test."
+SC_143:252	"I think so, too. We can't let them do as they please any longer. We have to stop them."
+SC_143:324	"That was too close."
+SC_143:351	"An explosion made that whirlpool. A huge one, too."
+SC_143:395	"What the heck is going on?"
+SC_143:426	"Never seen a whirlpool that big in all my days."
+SC_143:487	"They're plotting something on the sea floor. All right, we're diving again."
+SC_143:530	"Aww, do we gotta dive again, Big Brother?"
+SC_143:562	"Don't worry. That won't happen a second time."
+SC_143:608	"A nuclear test? What are those guys thinking?"
+SC_143:644	"Galactor is the enemy of all mankind. We won't let them get away with this."
+SC_143:688	"Man, what an awful whirlpool. I'm still dizzy."
+SC_143:734	"Even nuclear tests! We gotta squash these fellas flat, once and for all."
+# --- SC_144
+SC_144:72	"Ken, look. What is that?!"
+SC_144:144	"So they were after a vein of uranium down here."
+SC_144:190	"Let's sneak into that phantom submarine and take back the uranium."
+SC_144:231	"There's Turtle King's head, too. But this doesn't look like a headquarters."
+SC_144:283	"Galactor was collecting uranium for nuclear bombs."
+SC_144:333	"Whoa, it's huge! That's a real phantom submarine!"
+SC_144:378	"All right, let's feed it a Bird Missile."
+SC_144:425	"Don't be a fool, Joe! The stolen uranium must be on that sub. Look at these radar readings.
+SC_144:499	If that much uranium is scattered in the water, every sea in the world will die."
+SC_144:551	"Sorry."
+SC_144:678	"We're going aboard the phantom submarine."
+SC_144:701	"I'll go in alone to find out about their headquarters. You four go in and get the uranium back."
+SC_144:763	"Finding the headquarters matters, but we must get that uranium back. I'm counting on all of you."
+SC_144:817	"I'll go first. Wait until I tell you where to get in."
+SC_144:919	"Will you be okay alone, Big Brother?"
+SC_144:951	"Reckon it's my turn, then."
+# --- SC_145
+SC_145:72	Ken used a crab-shaped work boat to slip safely aboard the phantom submarine.
+SC_145:157	"You there! What do you think you're up to?!"
+SC_145:213	"Huh? What's going on? How did this guy get onto the God Phoenix's radio?"
+SC_145:281	"Everyone, stay calm."
+SC_145:309	"Darn it! What we do is none of your business! Get lost, Galactor!"
+SC_145:362	"You got some nerve, fella. What're YOU up to?"
+SC_145:407	"I guess my disguise isn't half bad. This is Gatchaman. It's me, Ken."
+SC_145:460	"Oh, it's just you, Big Brother. Don't scare me like that!"
+SC_145:495	"Hang on to one of the crab boats and you can get in. I'll use this disguise to find their boss."
+SC_145:579	"Suits you, Ken. You could start work for Galactor tomorrow."
+SC_145:635	"You startled us, Ken! If I'd met you in there, I'd have knocked you out."
+SC_145:687	"Be careful they don't catch you."
+SC_145:724	"Bet Galactor don't make a uniform my size."
+# --- SC_146
+SC_146:89	"The nuclear test was a success. The uranium mining is on schedule. Good, we're nearly there."
+SC_146:148	"Captain, where is Galactor's headquarters?"
+SC_146:189	"And why would you want to know that?"
+SC_146:223	"Well, sir, as a Galactor soldier, I'd really like to know."
+SC_146:268	"You have no need to know."
+SC_146:290	"Please tell me, Captain. I beg you."
+SC_146:327	"You're a stubborn one. Get back to your post."
+SC_146:362	"I'm afraid I can't do that. Bird, Go!!"
+SC_146:466	"Now, where is Galactor's headquarters?! Talk, or you'll be sorry."
+SC_146:516	"You're from the Science Ninja Team! You'll pay for this, brat."
+SC_146:571	"Come on, talk! Tell me!"
+SC_146:596	"Let go of me, boy, or my man pushes the button. Do you want to see ISO Headquarters melt away?"
+SC_146:664	"What did you say?"
+SC_146:684	"This undersea carrier has a nuclear missile. It's aimed at ISO Headquarters."
+SC_146:733	"What?!"
+SC_146:750	"It may miss, but everything within 50 kilometers will melt. So who cares where it lands? Wah ha ha ha!"
+SC_146:823	"I'll never forgive you!"
+SC_146:856	"Never forgive me? You fool. Hey, throw him in a cell."
+SC_146:904	"Yes, sir. Right away."
+SC_146:930	"What a nuisance. The rest of them must be close by. Find them and catch them. Now, back to work!"
+# --- SC_147
+SC_147:81	Joe, Jun, Jinpei and Ryu set out to take back the uranium. But Jinpei had a bad feeling.
+SC_147:163	"Sis, I'm kinda worried about Big Brother. Can I go after him?"
+SC_147:229	"Go ahead, Jinpei. Leave the rest to us."
+SC_147:271	"You're right. A disguise isn't like Ken at all, and I don't like him being alone. Will you go, Jinpei?"
+SC_147:333	"Knew it! You're the one who's worried most, Sis."
+SC_147:376	"Don't joke, Jinpei. It takes all five of us to be the Science Ninja Team."
+SC_147:413	"The uranium matters, but if anything happened to Ken, that would be just what Galactor wants."
+SC_147:479	"I know, I know. No need to get mad. With me there, he'll be fine."
+SC_147:528	"Can I go?"
+SC_147:554	"Sure. The three of us'll handle the uranium somehow."
+SC_147:611	"All right, let's move. Don't forget the Geiger counter."
+SC_147:659	"Jinpei, take care of Ken for me."
+SC_147:690	"Big Brother just can't do without me."
+SC_147:734	"Now, let's see if we can find that uranium."
+# --- SC_148
+SC_148:67	"Where's the uranium?"
+SC_148:131	"I can't tell if it's the stolen uranium, but there's a reading from the back, on the right."
+SC_148:185	"You be careful too, Jinpei. Don't let them see you."
+SC_148:225	"You're the one who should be careful, Sis."
+SC_148:263	"This is where I split. If you see Big Brother in his disguise, call me. Just don't knock him out by mistake!"
+SC_148:336	"Shall we? Hope there's no ambush this time."
+SC_148:383	"All righty, let's go."
+# --- SC_149
+SC_149:71	"Looks like this is where they keep the uranium."
+SC_149:109	"The reading's strong. This must be it. But there are guards. What do we do?"
+SC_149:158	"Ryu and I will take them out. You with me, Ryu?"
+SC_149:191	"Fine by me, but if we make a ruckus here, won't it cause trouble for Ken and Jinpei?"
+SC_149:244	"I know! I have a good idea. Leave this to me."
+SC_149:286	"What's the good idea?"
+SC_149:314	"Hee hee, I'm not telling."
+SC_149:335	Leave it to Jun?|(Yes / No)|
+SC_149:366	Leave it to Joe and Ryu?|(Yes / No)|
+SC_149:406	"Wait here."
+SC_149:422	"Bird, Go!!"
+SC_149:513	"This is my plan. See you soon."
+SC_149:553	"Okay, let's go."
+SC_149:576	"I don't much like this."
+SC_149:593	"Say, Joe, shouldn't we leave this to Jun after all?"
+SC_149:628	Go and fight the Galactor guards?|(Yes / No)|
+SC_149:669	"Yoo-hoo! Mister Galactor soldier!"
+SC_149:712	Ryu had been right to worry.
+SC_149:729	Galactor heard the noise at the uranium store, and in no time the three were surrounded.
+SC_149:778	They fought hard, but the three were captured.
+SC_149:799	GAME OVER
+# --- SC_150
+SC_150:45	"Sorry to keep you waiting."
+SC_150:64	"Hey, what are you doing in a place like this?"
+SC_150:99	"What am I doing? Your boss sent for me, didn't he?"
+SC_150:143	"How about in the storeroom?"
+SC_150:165	"Huh? In the... storeroom?"
+SC_150:191	"Let me in."
+# --- SC_151
+SC_151:35	"Now, where did Big Brother get to?"
+SC_151:82	"Hey, isn't that Big Brother's SOS?"
+SC_151:111	"It's close. Is it this room?"
+SC_151:191	"Jinpei, am I glad to see you."
+SC_151:216	"Heh heh, you just can't do without me."
+SC_151:251	"Let's get out of here first. I'll explain on the way to the command room."
+SC_151:321	"What's up, Big Brother? Why the big hurry? The phantom sub's not going anywhere."
+SC_151:378	"They call it an undersea carrier. It has a nuclear missile, aimed at ISO Headquarters."
+SC_151:434	"What?! What are we gonna do?"
+SC_151:467	"I don't know what to do, either."
+SC_151:501	"How do you know all that, Big Brother?"
+SC_151:531	"I had their captain by the throat, but he said if I tried anything, they'd push the button... That's it! We'll smash the launch button."
+SC_151:605	"I like it! See, it was worth having the great Jinpei come along."
+SC_151:649	"All right, to the command room. Even if they're there, we have to destroy that launch switch, no matter what."
+# --- SC_152
+SC_152:43	"What's wrong? Won't you let me in?"
+SC_152:85	"Hey, what do we do?"
+SC_152:107	"What do you think? The boss sent for her. It's fine."
+SC_152:155	"But the storeroom? We could get in trouble."
+SC_152:190	"Who cares? She's just one girl."
+SC_152:224	"Well, then..."
+SC_152:257	"Joe, Ryu, now! Bird, Go!!"
+# --- SC_153
+SC_153:84	"It's set, Big Brother. Get back!"
+SC_153:114	"Hey, you two! What are you doing there?!"
+SC_153:147	"Now, blow it!"
+SC_153:187	"You again, boy. What is the meaning of this?"
+SC_153:224	"Heh, we blew up your launch switch! Now you can't use your missile. Serves you right!"
+SC_153:289	"Ha ha ha! A little too hasty, boys. There never was a launch button."
+SC_153:345	"What? You're lying!"
+SC_153:372	"The missile is fired when I give the launch room the order. Wah ha ha! Science Ninja Team? What a useless bunch."
+SC_153:442	"You caught me off guard with Turtle King, but now it's over, Gatchaman or whatever you are.
+SC_153:483	The ISO will vanish, and the world's scientists with it."
+SC_153:513	"Launch room, this is the captain. Is the missile ready?"
+SC_153:551	"Damn! This can't be happening!"
+# --- SC_154
+SC_154:73	"Never thought Jun would pull a trick like that."
+SC_154:111	"What do you mean, trick? Call it a woman's secret weapon."
+SC_154:169	"You got me. I guess men really do fall for that. I'd better watch out, too."
+SC_154:221	"It's not a weapon I like to use, though. On Galactor, of all people. Brr."
+SC_154:276	"Scary. Women're downright dangerous."
+SC_154:323	"Now, the uranium."
+SC_154:352	"Wouldn't have minded watchin' just a little longer."
+SC_154:414	"Ryu, you carry out the uranium. We'll go and join Ken."
+SC_154:472	"Joe! Look out!"
+SC_154:506	"Whoa! Take this!"
+SC_154:554	"That bastard wasn't done yet."
+SC_154:589	"Tch. Kill me if you like. The nuclear missile will still be fired. You're finished, and so is the Earth."
+SC_154:654	"Hey, what are you talking about?"
+SC_154:678	"This undersea carrier is going to fire a nuclear missile. It's aimed at your precious ISO Headquarters."
+SC_154:738	"What? We won't let you! Where are they firing it from? Tell me!"
+# --- SC_160
+SC_160:81	"All right. If you can answer my questions, I'll tell you where the launch room is."
+SC_160:121	"But one wrong answer and it's over, right there. Is that all right with you? Well, will you answer?"
+SC_160:179	(Yes / No)|
+SC_160:216	"Sure, let's hear it."
+SC_160:251	"Hang on. It'd be quicker to get it out of this fella."
+SC_160:300	"We ain't got time to go lookin' for the launch room."
+SC_160:352	"What do you mean, it's over?"
+SC_160:379	"I mean it's over."
+SC_160:408	"All right, ask away."
+SC_160:437	"Very well. Here's the question."
+SC_160:468	"Very well. Next question."
+SC_160:516	"Wrong. You have no right to defend the peace of this Earth."
+SC_160:564	"Aw, come on. Give us one more chance."
+SC_160:606	"The laser beam of Turtle King, the pride of Galactor, is light green."
+SC_160:690	"Turtle King's laser takes ten minutes to charge."
+SC_160:761	"Turtle King runs on uranium."
+SC_160:822	"The undersea carrier we are on now is Galactor's headquarters."
+SC_160:884	"Galactor is an evil organization."
+SC_160:932	"This is the last question. Listen well. Galactor's soldiers are evil men. Well?"
+SC_160:1014	"I see now how much you want to save this Earth."
+SC_160:1052	"Even we don't want to fire a nuclear missile. The launch room is on Deck 2, at the stern. Go."
+SC_160:1126	"Um... thank you."
+SC_160:1152	"Come on, let's move."
+SC_160:1176	"Want me to come along?"
+SC_160:1202	"The two of us will be fine. Ryu, load the uranium into the God Phoenix and stand by."
+SC_160:1257	"We may end up blowing the whole carrier. We've got to get at least the uranium home."
+# --- SC_161
+SC_161:68	"Deck 2, at the stern, he said. That should be... this way. Let's hurry."
+SC_161:162	"No way I'm letting Galactor fire a nuclear missile!"
+SC_161:249	"Let's join Ken and Jinpei. They're probably raising hell in the command room."
+# --- SC_162
+SC_162:97	"Launch room, this is the captain. Fire the nuclear missile."
+SC_162:136	"Launch room, what's wrong?"
+SC_162:152	"Hey, what's the matter? Answer me!"
+SC_162:176	"Fire! Can't you hear me?!"
+SC_162:220	"Big Brother, what's he doing?"
+SC_162:281	"Something's happened."
+SC_162:320	"Joe!"
+SC_162:341	"Call all you like. It won't help."
+SC_162:436	"Jun, you came!"
+SC_162:465	"You were about to fire, huh? Glad we made it in time."
+SC_162:510	"Too bad. Your launch room is gone."
+SC_162:557	"Sis!"
+SC_162:582	"You... The launch room..."
+SC_162:608	"Looks like your plan has failed. Tell us where the headquarters is, and we'll spare your life. Now talk!"
+SC_162:679	"The headquarters? Don't push your luck, brats. You will not leave this undersea carrier alive!"
+# --- SC_163
+SC_163:88	"You're strong, all of you."
+SC_163:133	"Ready to tell us where the headquarters is?"
+SC_163:169	"I don't know where it is. Only Lord Berg Katse knows."
+SC_163:224	"I can still go on."
+SC_163:251	"If we keep fighting here, we'll never get done."
+SC_163:291	"You guys are just too weak!"
+SC_163:341	"Is he the boss?"
+SC_163:369	"So you're just an underling. And your boss is Berg Katse!"
+SC_163:414	"Berg Katse..."
+SC_163:441	"Then let's make him cough up where that guy is!"
+SC_163:479	"I have only ever met Lord Katse over the radio. No one knows where he is."
+SC_163:551	"Is that true?"
+SC_163:572	"You don't know where your own boss is? Then who the hell built this undersea carrier?!"
+SC_163:634	"Is that really true?"
+SC_163:657	"Big Brother, I bet he's lying."
+SC_163:694	"Think I'm lying if you like. I do not know."
+SC_163:726	"Galactor is a guerrilla force spread all over the world. However hard you fight, you can never wipe it out."
+SC_163:790	"Turtle King and the undersea carrier were both built by a part of our organization, on Lord Katse's orders."
+SC_163:844	"However hard you try, it is useless. This Earth is destined to be ruled by Galactor."
+SC_163:921	"Can y'all hear me? There's crab mechas closin' in on the God Phoenix. I'm comin' to get you, so git back here."
+SC_163:1040	"All right, let's go back for now."
+SC_163:1068	"Oh, come on, Ryu. Can't you handle it on your own?"
+SC_163:1107	"Our job is to bring back the uranium. Let's hurry back."
+SC_163:1149	"What do we do with this guy, Big Brother?"
+SC_163:1181	"...Forget him. Leave him be."|
+SC_163:1212	"The uranium's all on board. Let's clear out for now."
+SC_163:1262	"Busy, are we, boys? You came all this way, and you're leaving already? Don't think you'll get home safely."
+SC_163:1318	"Next you will face the undersea carrier itself. If you value your lives, leave the uranium here."
+SC_163:1395	"We don't have time for your monster submarine."
+SC_163:1436	"What?! Be glad we didn't kill you!"
+SC_163:1485	"Come on, let's hurry. Ryu is in danger."
+SC_163:1526	"Give back the uranium? After all that? Next time we'll fire a nuclear missile at YOU!"
+SC_163:1625	"Hurry, hurry!"
+SC_163:1671	"So that God Phoenix is your ship? My undersea carrier will send it to the bottom of the sea!"
+SC_163:1724	"Go on, then. This is the last I'll see of your faces."
+# --- SC_164
+SC_164:66	"You have failed again."
+SC_164:85	"Yes, Lord Berg Katse."
+SC_164:106	"You imbecile! First you sacrifice Turtle King, and now you let them destroy the undersea carrier!"
+SC_164:158	"I am deeply sorry."
+SC_164:177	"Leader X is furious, too. You will answer for this, Captain."
+SC_164:212	"Yes, my lord..."
+# --- SC_165
+SC_165:103	The Science Ninja Team destroyed Galactor's undersea carrier and safely brought back the uranium.
+SC_165:151	Their battle was over, and at last the five of them could smile again.
+SC_165:254	"We can finally go home. What a day."
+SC_165:291	"Jinpei, how about I take you somewhere in my Cessna?"
+SC_165:332	"Yahoo! You mean it, Big Brother?"
+SC_165:360	"Oh, I forgot. My Cessna only has one seat."
+SC_165:398	"Aw, that's mean! You were teasing! Take me somewhere, Big Brother. I don't wanna mind the shop for Sis."
+SC_165:471	"My next race is coming up. When I get back, I'll tune the car first. Then practice."
+SC_165:533	"The shop's been closed for a while, so when we get back, you'll do the cleaning, Jinpei."
+SC_165:587	"Whaaat? I gotta clean? And what'll you do, Sis?"
+SC_165:627	"Me? Let's see, maybe I'll take a little trip. You'll mind the shop, too, won't you, Jinpei?"
+SC_165:687	"Hey, Sis, that's not fair!"
+SC_165:732	"The medal for best work today goes to me, no question!"
+SC_165:777	"Ahh, now I can eat my fill. What'll I have? Ooh, my mouth's waterin' already..."
+SC_165:853	"Well done, everyone. Return to base at once."
+SC_165:911	"All righty, next stop, Crescent Base!"
+# --- SC_166
+SC_166:115	"What in tarnation is that?!"
+SC_166:162	"Science Ninja Technique: Firebird!"
+SC_166:205	"He's going to ram us!"
+SC_166:238	"It's coming right at us!"
+SC_166:264	"It's the turtle's head!"
+SC_166:287	"I can't dodge it!"
+SC_166:327	"Energy generator into the red zone!"
+SC_166:378	"Raaaaaaaaaaargh!|Long live Lord Katse!"
+SC_166:505	And so the Science Ninja Team won the day.
+SC_166:525	But Galactor was already at work on a new plan to conquer the world.
+SC_166:574	Go, Gatchaman!|Fight, Science Ninja Team!
+# --- battle: enemies
+CHR:9	Berg Katse
+CHR:10	Turtle King Capt.
+CHR:11	Black Bird Captain
+CHR:12	Technician
+CHR:13	Soldier Captain
+CHR:14	S-Class Soldier
+CHR:21	Machine Gunner
+CHR:22	Female Soldier
+CHR:24	Science Staff
+CHR:25	Megazainer
+CHR:26	Gallack X
+CHR:27	Black Bird Soldier
+CHR:28	Fire-Eating Dragon
+CHR:29	Crayfish Mecha
+CHR:30	Mechanika
+CHR:31	Digger Wasp Mecha
+CHR:32	Large Spy Mecha
+CHR:33	Phantom Submarine
+CHR:34	Turtle King
+CHR:35	Crab Bulldozer
+CHR:36	Unmanned Sub
+CHR:37	Unmanned Sub Mk. 2
+CHR:38	Renzilla
+CHR:39	Angler
+CHR:40	Anemone Mecha
+CHR:41	Spy Mecha
+CHR:42	Saucer Mecha
+CHR:43	Saucer Mecha Mk. 2
+CHR:44	Mecha Ball
+CHR:45	Kamisoral
+CHR:46	Ladybug Mecha
+CHR:47	Ray Mecha
+# --- battle: weapons and attacks
+WEPON:0	Normal Attack
+WEPON:5	Feather Shuriken
+WEPON:10	Bomb
+WEPON:15	Punch
+WEPON:16	Boomerang Knife
+WEPON:17	Birdrang
+WEPON:18	Tornado Fighter
+WEPON:20	Haymaker
+WEPON:21	Special Airgun
+WEPON:24	Body Slam
+WEPON:25	Alloy Yo-Yo
+WEPON:28	Clackers
+WEPON:29	Clacker Bomb
+WEPON:33	Open-Hand Slap
+WEPON:36	Bird Missile
+WEPON:37	Super Bird Missile
+WEPON:38	Multiple Firebird
+WEPON:39	Firebird
+WEPON:40	Machine Guns
+WEPON:42	Missile
+WEPON:45	Uppercut
+WEPON:46	Pistol
+WEPON:47	Machine Gun
+WEPON:50	Beam
+WEPON:51	Spin Attack
+WEPON:52	Destruction Ray
+WEPON:53	Pummel
+WEPON:54	Headbutt
+WEPON:56	Pincer Attack
+WEPON:57	Ray
+WEPON:67	Fireball
+WEPON:68	Claw
+WEPON:69	Laser
+WEPON:71	Beam Attack
+WEPON:75	Katse Beam
+WEPON:77	Beam Pistol
+WEPON:86	Flamethrower
+WEPON:87	Bite
+WEPON:89	Torpedo
+WEPON:92	Knife Stab
+WEPON:93	Knife Throw
+WEPON:101	Scythe Attack
+WEPON:103	Gatchaman Fire
+WEPON:104	Guided Missile
+WEPON:106	Falling Leaf
+WEPON:107	Machine Gun Butt
+WEPON:108	Brawl
+# --- battle: messages (16, 18-22 look like the makers' placeholders)
+BTLMES:3	: 
+BTLMES:4	 damage!
+BTLMES:6	 has fallen!
+BTLMES:7	 nods off!
+BTLMES:8	 woke up!
+BTLMES:9	 is asleep.
+BTLMES:12	The team was wiped out.
+BTLMES:16	"Gatchaman, move out! (0)"
+BTLMES:17	"Birdrang!!"
+BTLMES:18	"Gatchaman, move out! (1)"
+BTLMES:19	"The boss moves out."
+BTLMES:20	"The boss has 0 HP."
+BTLMES:21	"The boss retreats. (0)"
+BTLMES:22	"The boss retreats. (1)"
+# --- battle cries: Ken, Joe, Jun, Jinpei, Ryu, God Phoenix, others
+BTLMES:25	"Hah!"
+BTLMES:26	"Hah!"
+BTLMES:27	"Hiyah!"
+BTLMES:28	"Tah!"
+BTLMES:29	"Take that!"
+BTLMES:30	"Go, Feather Shuriken!"
+BTLMES:31	"Eat this! Feather Shuriken!"
+BTLMES:32	"Yah!"
+BTLMES:34	"Hup!"
+BTLMES:35	"How's this?"
+BTLMES:36	"Eat this!"
+BTLMES:37	"There!"
+BTLMES:38	"Try this on for size!"
+BTLMES:39	"Hup! This'll finish you!"
+BTLMES:40	"Here I come!"
+BTLMES:41	"Boomerang!"
+BTLMES:42	"Birdrang!"
+BTLMES:43	"Everyone ready?|Science Ninja Technique:|Tornado Fighter!"
+BTLMES:44	"This ends it! Take that!"
+BTLMES:45	"You bastards!|You'll pay for this!"
+BTLMES:46	"Playtime's over."
+BTLMES:47	"All right, here goes!|Science Ninja Technique:|Tornado Fighter!"
+BTLMES:48	"Hyah!"
+BTLMES:49	"This is the end for you!"
+BTLMES:50	"Yaaaaaaaaaah!"
+BTLMES:51	"Science Ninja Technique:|Tornado Fighter!"
+BTLMES:52	"Taah!"
+BTLMES:53	"Get a load of my Clackers!"
+BTLMES:54	"Heh heh, this'll do ya in!"
+BTLMES:56	"Take that! And that!"
+BTLMES:57	"Raaaaaaaaaargh!"
+BTLMES:58	"Raah! Outta my way!"
+BTLMES:59	"Tornado Fighter!|Here we go!"
+BTLMES:60	"Finish them off!"
+BTLMES:61	"Fire!"
+BTLMES:63	"Science Ninja Technique:|Multiple Firebird!"
+BTLMES:64	"Science Ninja Technique:|Firebird!"
+BTLMES:65	"Strafe them!"
+BTLMES:66	"Bombs away!"
+BTLMES:68	"Go!"
+# --- entering a battle
+BTLMES:70	"I'll show you|the iron fist of justice!"
+BTLMES:71	"Don't make me angry."
+BTLMES:72	"I'll be your opponent.|Come at me|any way you like."
+BTLMES:73	"Hey, Galactor!|Think you can keep up?"
+BTLMES:74	"All righty! I'll take care|of the whole lot of you!"
+BTLMES:75	"Battle stations!|We're counting on you, Ryu."
+BTLMES:76	"Gatchaman!|Watch closely how I fight."
+BTLMES:77	"Cover the|Science Ninja Team!"
+BTLMES:78	"Scramble!"
+# --- down
+BTLMES:80	"Damn!"
+BTLMES:81	"That hurts, damn it."
+BTLMES:82	"Eeek!"
+BTLMES:83	"Sis..."
+BTLMES:84	"They got me..."
+BTLMES:85	"We've lost control!!!"
+BTLMES:86	"Ken..."
+BTLMES:87	"The rest is up to you."
+BTLMES:88	"Win this,|Science Ninja Team!"
+BTLMES:90	"Wh-What? Who are these guys?"
+BTLMES:91	"Damn brats!|You'll pay for this!!"
+BTLMES:92	"Fall back, everyone!!!!"
+BTLMES:93	"Long live Lord Katse!"
+BTLMES:94	"Lord Katse...|Please forgive me."
+BTLMES:95	"This can't be!|Fall back, everyone!!!!"
+BTLMES:96	"Ngh..."
+BTLMES:97	"We're pulling out."
+BTLMES:98	"Owww..."
+BTLMES:99	"Ngh..."
+BTLMES:100	"Hmph!|Don't think you've won!"
+BTLMES:101	"Lord Katse...|Please forgive me."
+BTLMES:102	"Regroup!|Pull back for now."
+BTLMES:103	"Curses...|Long live Lord Katse!"
+BTLMES:104	"Ngh..."
+BTLMES:105	"Hah... hah... hah..."
+BTLMES:106	"One day, without fail,|our comrades|will defeat you!"
+# --- enemy leaders
+BTLMES:110	"Hey! Call for backup."
+BTLMES:111	"Don't falter! Attack!!"
+BTLMES:112	"Send reinforcements, now!"
+BTLMES:113	"Not bad at all."
+BTLMES:114	"Hold this position|at all costs!"
+BTLMES:115	"What a disgrace!|Now go!"
+BTLMES:116	"This undersea carrier|cannot possibly lose!"
+BTLMES:117	"No choice. Call for backup."
+BTLMES:118	"Isn't anyone there?!"
+BTLMES:119	"What are you doing?|Pull yourselves together."
+BTLMES:120	"Come on, you lot,|keep attacking!"
+BTLMES:121	"Don't let them get away!"
+BTLMES:122	"I'll show you the terror|of the Spy Mecha army."
+BTLMES:123	"Attack!|Destroy the facility."
+BTLMES:124	"Call for backup."
+BTLMES:125	"You won't leave here alive!"
+BTLMES:126	"Do not let them escape!"
+# ===== Chapter 2
+# --- SC_210 (Leader X and Katse; the woman customer; who is who)
+SC_210:59	Rapid advances in technology had brought mankind great progress and an age of prosperity.
+SC_210:105	But progress had its price: pollution of every kind, and nature destroyed by reckless development.
+SC_210:142	Nor had anyone found an answer to the serious shortage of energy.
+SC_210:182	To solve these problems, mankind gathered scientists and engineers from all over the world.
+SC_210:225	They formed the International Science Organization, the ISO, and set out to develop clean energy.
+SC_210:268	Now the new energy mankind had waited for, superconducting energy, was near: the UE Facility was almost complete.
+SC_210:375	Leader X
+SC_210:393	Galactor
+SC_210:406	Galactor's secret base. The command room, on basement level 2.
+SC_210:433	Leader X plots to conquer the Earth. He never shows himself to anyone.
+SC_210:489	Not even to Berg Katse, the commander of the evil Galactor.
+SC_210:511	"Katse, the humans were building a facility to produce a new type of energy.
+SC_210:561	What has become of it?"
+SC_210:587	"I have sent my men into the ISO, sir. They are spying there at this very moment."
+SC_210:641	"And? Did you learn anything?"
+SC_210:673	"According to our findings, they call it Ultra Electron. The UE Facility."
+SC_210:726	"It is still experimental, it seems, but nearing completion.
+SC_210:756	Its purpose is indeed to create a new form of energy."
+SC_210:787	"We do not yet know where this facility is, however..."
+SC_210:829	"Very well! Katse, use all of Galactor's might to find the UE Facility and seize it. Understood?"
+SC_210:900	"As you wish, Leader X. The reports say the head of the facility is a woman, a Dr. Shiratori..."
+SC_210:956	"Leader X, this Dr. Shiratori... Shall I have her killed?"
+SC_210:1004	"You imbecile! What good is the head of the facility to us dead? You will kidnap her!"
+SC_210:1051	"With the UE Facility in our hands, Galactor's mecha will have dozens of times more energy."
+SC_210:1101	"The day we conquer the Earth is drawing near at last. Do you understand that, you fool?"
+SC_210:1157	"A thousand pardons, Leader X. You are absolutely right.
+SC_210:1196	I shall send my men to kidnap the woman at once."
+SC_210:1235	"Katse, find the UE Facility and make it ours. And once we have conquered the world, heh heh heh... you..."
+SC_210:1306	"I... What will become of me?"
+SC_210:1337	"I shall promote you to Leader Z."
+SC_210:1369	"What? Me, Leader Z? T-Truly?
+SC_210:1399	Leader X, I shall stake my very life on serving you!"
+SC_210:1427	"Wretched humans, I will take that facility at any cost! And then I shall present the Earth to Leader X!"
+SC_210:1490	"See that you do it well. I will not tolerate failure!"
+SC_210:1523	"I shall give the order this instant. One moment, please."
+SC_210:1570	"Men! Is everything ready?
+SC_210:1590	...Splendid. Send out the Spy Mecha at once and find the UE Facility!"
+SC_210:1639	"Yes, Lord Katse. We are moving out."
+SC_210:1674	"Go on, go on, hurry!"|(Me, Leader Z! Leader Z, Leader Z! My luck is turning at last!)
+SC_210:1741	(Katse, you fool... As if there could be two leaders! X alone is quite enough.
+SC_210:1779	Z is my code for an execution!)
+SC_210:1832	Woman Customer
+SC_210:1887	"Can I still get lunch?"
+SC_210:1977	"No? But there are still two and a half minutes left."
+SC_210:2016	(Oh dear. And Jinpei's gone off on his break early.)|"I'm sorry, lunch is over."
+SC_210:2096	"Oh, no. Anything will do. Please, just give me something to eat."
+SC_210:2145	"I'm sorry, we've run out of ingredients..."
+SC_210:2196	"Are you sure it isn't that you can't cook?"
+SC_210:2234	"How rude! I'll have you know I'm good with eggs!"
+SC_210:2269	"If Jinpei were here, he'd make you something. I'm just not supposed to do the cooking. Hmph!"
+SC_210:2326	What do you do?|
+SC_210:2335	1. Cook it yourself
+SC_210:2348	2. Go elsewhere
+SC_210:2361	3. Fry an egg
+SC_210:2399	"Oh, thank you. Then I'll borrow your kitchen. Believe me, it's better for you this way."
+SC_210:2464	"What?! I'm never setting foot in this place again!"
+SC_210:2512	"Oh ho ho! Good with eggs, she says, and it's a plain old fried egg."
+SC_210:2612	ISO
+SC_210:2619	Crescent Base
+SC_210:2661	Ryu
+SC_210:2671	The Science Ninja Team... When the evil organization Galactor grew active after World War III,
+SC_210:2725	Dr. Kozaburo Nambu proposed this special defense force to the ISO to stop it.
+SC_210:2772	The ISO...
+SC_210:2780	Short for the International Science Organization.
+SC_210:2827	It works on the energy problem, the crisis that faces the Earth in the age of our story.
+SC_210:2886	Crescent Base... A secret base built to give the Science Ninja Team its mobility.
+SC_210:2929	It lies under water, disguised as a crescent-shaped coral reef, and it can move.
+SC_210:2967	It is unarmed, but it is a huge base that does everything from servicing the God Phoenix to making Bird Missiles.
+SC_210:3029	Ken Washio, Ken the Eagle. Leader of the Science Ninja Team, G-1. Age 18.
+SC_210:3059	His father went missing in World War III. His mother died of illness.
+SC_210:3083	Dr. Nambu took him in from an orphanage and raised him to lead the Science Ninja Team.
+SC_210:3127	He runs the airfield his father left him, and works as a test pilot and mail carrier.
+SC_210:3185	George Asakura, Joe the Condor, G-2. Age 18.
+SC_210:3214	His father was a Galactor boss, shot dead for disobeying orders.
+SC_210:3250	Joe was badly wounded too, but Dr. Nambu saved his life.
+SC_210:3293	He is a racing driver and lives in a trailer.
+SC_210:3337	Jun, real name unknown. Jun the Swan, G-3. Age 16.
+SC_210:3368	Half Japanese, half American, and raised in an orphanage. Nothing else is known.
+SC_210:3393	Her nimble hands are a great help in escapes, but not in the kitchen. She runs a cafe, Snack J.
+SC_210:3451	Jinpei. Jinpei the Swallow, G-4. Age 13.
+SC_210:3473	When he was 3, Jun found him at the foot of Mt. Jupiter. She gave him his name, too.
+SC_210:3513	The quickest of the team. He does the cooking at Snack J. Jun, by the way, can only make fried eggs.
+SC_210:3576	Ryu. Ryu the Owl, G-5. Age 17.
+SC_210:3596	The only one with both parents living, and a little brother. From a northern fishing village. Swims well, runs a marina.
+SC_210:3673	Kozaburo Nambu, father and mentor of the Science Ninja Team.
+SC_210:3701	A man of great learning in many fields. His wealth is vast, and he has many sponsors.
+# --- SC_211
+SC_211:90	"As you have heard, the UE test facility, the heart of the new energy plan, will soon be complete."
+SC_211:154	"Dr. Shiratori, who designed the UE test facility and heads it,
+SC_211:190	has been in hiding here at Crescent Base. Now she will go and take command on site.
+SC_211:240	Galactor has surely learned of this as well."
+SC_211:276	"Jun, I would like you to be the doctor's bodyguard."
+SC_211:345	"So it's nearly finished."
+SC_211:374	"Finished? It's only a test facility.
+SC_211:397	Let's hope Galactor doesn't take over the world before the real thing starts up."
+SC_211:454	"One woman as a bodyguard? I don't like it. Why don't we all go?"
+SC_211:513	"Guarding someone that important... Can I do it on my own?"
+SC_211:562	"With Sis gone, I can take it easy! I've been waitin' for this day."
+SC_211:613	"What do you mean, you've been waiting for this day, Jinpei?"
+SC_211:655	"Uh, nothing! With you as a bodyguard, she'll be safe, Sis. Heh heh."
+SC_211:715	"If Jun's off on guard duty, there's just the four of us left..."
+SC_211:764	"It is only a test facility, but I want to collect its data quickly.
+SC_211:796	Full operation must begin as soon as possible."
+SC_211:833	"Sending Jun alone does worry me, but a large group would only attract attention.
+SC_211:867	It was a hard decision, but she will go alone."
+SC_211:895	"I want you four to stand by here at Crescent Base. Be ready to move out at any time."
+SC_211:988	(If it only takes one, I could have gone.)
+SC_211:1027	"It's the off-season, no races. I don't mind waiting."
+SC_211:1086	"By the way, where is Dr. Shiratori now?"
+SC_211:1129	"In her lab? Then I'll go and say hello. What about my Bird Style?"
+SC_211:1195	"Now, what'll I do to kill some time?"
+SC_211:1242	"First things first: let's eat."
+SC_211:1275	"What is it?"
+SC_211:1297	"She should be in her laboratory. Her long stay at the base is ending, and she must be busy packing.
+SC_211:1347	You might give her a hand."
+SC_211:1379	"Change out of your Bird Style. Wear everyday clothes on guard duty as well.
+SC_211:1419	Attracting attention would be dangerous. That is all. Dismissed."
+# --- SC_212
+SC_212:72	"We're on standby here.
+SC_212:86	I don't like Jun going alone, but all five of us can't go trooping along, either."
+SC_212:165	"Two women can move around more easily. It was a hard decision for Dr. Nambu, too."
+SC_212:219	"Hey, Jinpei, are you teasing your leader? Don't forget, we'll be stuck here together for a while."
+SC_212:272	"How about you start on your homework? The doctor asked me to see to it."
+SC_212:324	"Standby's boring. Maybe I'll go polish the Bird Missiles."
+SC_212:379	"You wanted to go instead of Sis, didn't ya, Big Brother? It's written all over your face."
+SC_212:454	"I'm going to drill you hard, so be ready."
+SC_212:491	"Kids have to study. Ha ha ha!"
+SC_212:525	"Aw, wait a minute! We're on standby at the base. Why do I gotta do homework?
+SC_212:578	Gimme a break!"
+SC_212:620	"That's where you're wrong, Jinpei. Do you think someone who only fights and never studies is fit to lead?"
+SC_212:725	"He's right, Jinpei. Then again, a leader who only studies won't beat Galactor."
+SC_212:787	"The great Jinpei fights for world peace, and he's stuck at the base doing homework? That's just sad, Big Brother!"
+SC_212:858	"That's right. One day you'll grow up and lead the Science Ninja Team.
+SC_212:898	So work hard now, for when that day comes."
+SC_212:940	"Well, that's about the size of it."
+SC_212:973	"Jinpei leading the Science Ninja Team? Then Galactor will still be around.
+SC_212:1017	That's a long way off. Wonder how long my body will hold out."
+SC_212:1057	"Me? The leader?"
+SC_212:1106	"Then let's have our future leader go and fetch Ryu."
+SC_212:1146	"I want to service the God Phoenix. I'm counting on you, Jinpei."
+SC_212:1197	"Ryu's in the mess hall, either eating or sleeping. Go get him."
+SC_212:1258	"Oh, it's not homework? Then no problem. Back in a flash!"
+SC_212:1308	Which room should Jinpei go to?
+SC_212:1325	1. Meeting Room
+SC_212:1334	2. Command Room
+SC_212:1343	3. Laboratory
+SC_212:1352	4. Hangar
+SC_212:1361	5. Mess Hall
+# --- SC_220
+SC_220:49	Jinpei came to the meeting room.
+SC_220:114	"What's wrong? Isn't Ryu here yet? I'm going on ahead to the hangar."
+SC_220:174	"Hey there, future leader. Finished your job?"
+SC_220:214	"When a job's a pain, you do it before anyone else. That's what makes a leader."
+SC_220:267	"I haven't been to the mess hall yet. I'll go get him."
+SC_220:320	"So Ryu was in the mess hall after all. Then I'm off to the hangar."
+SC_220:374	"Ryu's weight could save us one day. Better let him eat all he wants."
+SC_220:438	"I got Ryu, so now I'm doin' what I like. Boy, am I beat."
+SC_220:492	"Not so fast, Jinpei. You still have homework. Get it done."
+# --- SC_221
+SC_221:81	Jinpei came to the command room.
+SC_221:106	"Ah, Jinpei. Have you done your homework? I have asked Ken to help you, so learn it well."
+SC_221:175	"Ryu's not here, is he, Dr. Nambu?"
+SC_221:208	"Doctor, you really asked Big Brother? Then it makes no difference if Sis is here or not. Aww."
+SC_221:279	"Well, Jinpei. You seem to have time on your hands.
+SC_221:300	Why not go to the laboratory and help Jun? There was a great deal of luggage."
+SC_221:342	"Packing must be hard work for two ladies."
+SC_221:374	"Doctor, can I really be the leader someday?"
+SC_221:417	"Of course, Jinpei. You have all it takes."
+SC_221:444	"Yet I hope for the day, and soon, when the Science Ninja Team is no longer needed.
+SC_221:494	Do your best, Jinpei."
+# --- SC_222
+SC_222:16	Dr. Shiratori
+SC_222:63	Jinpei came to the laboratory.
+SC_222:83	This is what had happened there.
+SC_222:113	Jinpei came to the laboratory. But there was no one there.
+SC_222:153	"Oh?"
+SC_222:170	"My goodness!"
+SC_222:187	"What's the matter, Sis?"
+SC_222:217	"You came to my cafe the other day, didn't you?"
+SC_222:254	"Oh, you're the girl from that time. So that was your cafe."
+SC_222:295	(Uh-oh, looks like a catfight's about to start. I sure picked a bad time to come.)
+SC_222:365	"So you're Dr. Shiratori. I was terribly rude to you that day.
+SC_222:400	I'll be your bodyguard from now on. My name is Jun."
+SC_222:444	"I'm sorry about that day. I was so hungry, I didn't mean to say those things.
+SC_222:499	It just slipped out..."
+SC_222:517	"That's all right. It's true, I can't cook."
+SC_222:561	"To tell the truth, I'm hopeless at it, too. In a job like mine, there's no time to cook. You're the same, aren't you?
+SC_222:608	Let's be friends."
+SC_222:637	"Huh? Sis, what happened to that killer glare just now? I don't get women."
+SC_222:695	"Be quiet, Jinpei. This is a mission. You can clean up here."
+SC_222:742	"Hey, you always stick me with the chores! And don't go fighting with Dr. Shiratori!"
+SC_222:799	"Why would I fight with her? Mind your own business."
+SC_222:846	"And you must be Jinpei. You're on the Science Ninja Team, too? I'll be counting on you."
+SC_222:899	"Heh heh heh. Leave it to me. You'll be a lot safer than with Sis."
+SC_222:948	"What?! Say that again!"
+SC_222:983	"Don't get mad! It's just a joke."
+SC_222:1008	"You can guard me next time, Jinpei. Now, shall we be going?
+SC_222:1048	I'm in your hands, Jun."
+SC_222:1081	"So you're Dr. Shiratori. I really was very rude.
+SC_222:1152	"I'm sorry. I was hungry that day, and I didn't mean to say those things. It just slipped out..."
+SC_222:1221	"That day, Jinpei had taken his lunch break early and gone off somewhere.
+SC_222:1261	Jinpei! Say you're sorry to the doctor!"
+SC_222:1292	"Huh? What for? I got no idea what you're talking about."
+SC_222:1389	"Heh heh heh. You're safe with me around.
+SC_222:1415	They shoulda made me the bodyguard instead of Sis."
+SC_222:1462	"What are you saying? I'd never trust you to guard the doctor."
+SC_222:1514	"That's mean, Sis. I'm the future leader of the Science Ninja Team!"
+SC_222:1563	"Oh my, now I expect even more of you, Jinpei."
+SC_222:1603	"Future leader is all very well, but keep up your studies while I'm away."
+SC_222:1659	"I'm busy servicing the God Phoenix. I really don't have the time."
+SC_222:1714	"No! I'll tell Dr. Nambu on you!"
+SC_222:1744	"You're no match for your sister. Study hard, Jinpei.
+SC_222:1775	Well then, Jun, shall we be going?"
+SC_222:1847	I'll be your bodyguard from now on. My name is Jun."
+SC_222:1891	"I'm sorry about that day. I was so hungry,
+SC_222:1924	I didn't mean to say those things. It just slipped out..."
+SC_222:1966	"No, it's all right. Fried eggs are all I can make..."
+SC_222:2011	"Nonsense, it was delicious. Fried eggs are harder than people think, you know."
+SC_222:2071	"I'm the chef at that place, y'know.
+SC_222:2090	Come again and I'll cook you something really special."
+SC_222:2125	"Sis's famous fried egg hardly counts as a meal."
+SC_222:2175	"Oh, hush, Jinpei. The doctor said it was delicious."
+SC_222:2210	"Anyway, it's your fault for taking your lunch break early."
+SC_222:2255	"Why am I the one getting yelled at? Learn to cook a little!"
+SC_222:2306	"Now, now. You two really are close.
+SC_222:2327	Next time I'll have to try your cooking too, Jinpei. And Jun's fried eggs, of course."
+SC_222:2386	"You gotta come! I'll be waiting."
+SC_222:2417	"I will, I promise, Jinpei. Now, Jun, I'm in your hands."
+# --- SC_223
+SC_223:47	Jinpei came to the hangar.
+SC_223:141	"What? Even Big Brother isn't here yet. And I'm runnin' around all by myself. No fair."
+SC_223:204	"Now I'm hungry, too. Maybe I'll go eat something."
+SC_223:266	"What do you think?"
+SC_223:288	"What I think? She's beat up pretty bad. It'd be quicker to build a new one than fix this."
+SC_223:351	"What's up, you two? What's with the long faces?"
+SC_223:412	"We can do small repairs any time, but for a real overhaul, time is short."
+SC_223:479	"So what the God Phoenix needs is a big overhaul, huh."
+SC_223:530	"They know pretty much all about the God Phoenix's weapons by now."
+SC_223:594	"After all those battles, they can read us like a book."
+SC_223:630	"Galactor is bound to send out mecha that are stronger than us.
+SC_223:667	The fighting will get tougher from here on."
+SC_223:700	"Even the God Phoenix's got her limits. She's always givin' me the shivers."
+SC_223:763	"Yeah, I want some cool weapons on my Helibuggy, too."
+SC_223:821	"Jinpei. The Science Ninja Team's job is to patrol. We're not out to fight.
+SC_223:857	Only as many weapons as we need. That's how Dr. Nambu sees it. Don't forget that."
+SC_223:900	"I know, but if they beat us, it's all over!
+SC_223:933	Don't you care if Galactor takes over the world, Big Brother?"
+SC_223:984	"I'd like more weapons, too. But we have to avoid fighting whenever we can.
+SC_223:1026	We're not a squad of killers."
+SC_223:1056	"That's a tough one."
+# --- SC_224
+SC_224:42	Jinpei came to the mess hall.
+SC_224:66	"Ha, I knew it! You were in here eating."
+SC_224:105	"What're you talkin' about, Jinpei?"
+SC_224:136	"Joe said so. He said you're always in the mess hall, either eating or sleeping."
+SC_224:195	"That ain't so. If I wanna sleep, the lab's the best place. Nice and quiet there."
+SC_224:248	"Not anymore, it isn't. I was just there, and Sis
+SC_224:291	and Dr. Shiratori were about to have a fight."
+SC_224:333	"No foolin'? What happened?"
+SC_224:364	"They made up right there on the spot, and then it's 'Well, shall we be going?'
+SC_224:407	I just don't get women."
+SC_224:433	"Women're downright dangerous."
+SC_224:455	"Ooh, you've got experience, Ryu? Pardon me, I had no idea. Who was she?"
+SC_224:514	"Hey now, I been around a little, too. I ain't a kid like you, y'know."
+SC_224:576	"So I'm a kid! Sorry! Ken's waiting in the hangar, so get going.
+SC_224:609	The future leader came to fetch you in person. Be grateful!"
+SC_224:658	"What's he on about? Go on, kids oughta be in bed."
+SC_224:740	"Now, should I eat something? Not that there's much to eat in a base under the sea."
+SC_224:801	"Big Brother sure works a guy hard. Why does the great Jinpei hafta go looking for Ryu?"
+SC_224:877	"Oh, darn it! I didn't hafta go looking. I coulda just called him on my bracelet!"
+SC_224:935	"Man, I've still got a lot to learn."
+# --- SC_230
+SC_230:70	Jun left to guard Dr. Shiratori. The other four spent their days servicing the God Phoenix.
+SC_230:126	But Galactor's evil hand was steadily creeping closer.
+SC_230:220	"Everyone, can you hear me? Report to the command room at once."
+SC_230:354	"Ugh, movin' right after a meal is rough."
+SC_230:395	"All righty, on my way."
+SC_230:448	"Is everyone here? We have an urgent report: unknown mecha are approaching the UE Facility.
+SC_230:488	Go and investigate at once."
+SC_230:524	"So Galactor finally found the facility."
+SC_230:567	"No sweat. One good shot and it's over."
+SC_230:629	"Let's hurry, Big Brother!"
+SC_230:658	"While Sis is away, I'm grabbing all the glory!"
+SC_230:707	(They're sendin' us out without Jun. That ain't good at all.)
+SC_230:785	"With Jun away, the four of you will have to go. Please be extremely careful."
+SC_230:872	"Relax. I could handle it alone."
+SC_230:928	"No nagging from Sis, so I can really cut loose."
+SC_230:979	"Sis always gets all the good parts.
+SC_230:1012	Now it's the great Jinpei's turn!"
+SC_230:1044	(They all forgot. Without Jun's Sonic Car, we can't use the Firebird.)
+SC_230:1090	(Reckon I'll keep quiet for now.)
+SC_230:1143	"It takes all five of us to be the Science Ninja Team. Don't talk like that, Jinpei."
+SC_230:1188	"Sorry, Big Brother. I just mean I'll do Sis's share, too."
+SC_230:1240	"Then work for two, Jinpei."
+SC_230:1273	"Can't blame Jinpei. I don't get much of a turn, either."
+SC_230:1326	"It was to be expected that Galactor would find the UE Facility."
+SC_230:1365	"I want you to defend it with all your might."
+SC_230:1390	"Science Ninja Team, gather! Launch the God Phoenix!"
+# --- SC_231
+SC_231:91	"Whoa, it's crawlin' with mecha!"
+SC_231:146	"A lot of small mecha. What are they up to?"
+SC_231:189	"All right! Let's treat 'em to a Bird Missile. Ken, let me do it."
+SC_231:242	"This is bad! They've got the UE Facility surrounded!"
+SC_231:291	"Too many of 'em. How're we s'posed to fight that?"
+SC_231:340	"Joe, wait! If you fire a Bird Missile here, you could hit the facility."
+SC_231:400	"You've got a point. So what do we do?"
+SC_231:429	"Honestly, Joe, you've got no patience."
+SC_231:466	"How 'bout we lure 'em out first?"
+SC_231:514	"Let's call the doctor and work out a plan."
+SC_231:550	"If they'd just move away from the UE Facility, we could cut loose."
+SC_231:630	"Looks to me like they're just watchin' and waitin'."
+# --- SC_232
+SC_232:53	"This is Nambu. What is it?"
+SC_232:98	"We've run into a large number of small mecha. They're too close to the facility for us to act.
+SC_232:137	And they aren't attacking us."
+SC_232:177	"I see. They may be survey mecha. Fly around them and see if you can lure them away."
+SC_232:252	"Ryu, circle around them and lure them up high."
+SC_232:298	"If we dawdle, this will turn ugly. Let's get it over with."
+SC_232:349	"Fly her nice and smooth, Ryu."
+SC_232:379	"Yup."
+# --- SC_233
+SC_233:26	Spy Mecha Captain
+SC_233:55	"Lord Katse, the God Phoenix has appeared. What are your orders?"
+SC_233:111	"Where there's a UE Facility, there's a Science Ninja Team, I suppose. Hmph."
+SC_233:138	"First, surround the God Phoenix with the Spy Mecha. Then destroy it with the Large Spy Mecha."
+SC_233:208	"Yes, Lord Katse. What of the woman scientist?"
+SC_233:244	"She is already in my hands! And so is a girl from the Science Ninja Team. Now they are only four. This is our chance. Don't bungle it!"
+SC_233:366	"They followed us up here all right. So what do we do now?"
+SC_233:437	"It looks like we're surrounded."
+SC_233:468	"I told you so. We should've blasted them right away."
+SC_233:518	"Let's use the Firebird and get outta here."
+SC_233:549	"We can't move an inch like this. Without Jun, we can't hold the Firebird for long. What do we do, Ken?"
+# --- SC_234
+SC_234:73	"Big Brother! Here comes a big one!"
+SC_234:125	"That must be the main one."
+SC_234:150	"All right, here we go!"
+SC_234:174	"Let's give them a real show."
+SC_234:205	"Big Brother, a big one's coming!"
+SC_234:240	"Sendin' nothin' but small fry at us, dang Galactor!"
+SC_234:285	"I'll knock the lot of 'em clean outta the sky."
+# --- SC_235
+SC_235:107	"So you've done it to me again, Science Ninja Team! But never mind. I have some good news for you."
+SC_235:224	"It's you, Berg Katse!"
+SC_235:254	"What news?!"
+SC_235:279	"Listen to him, the king of losers."
+SC_235:319	"Hey, Katse! Where are you?! Come on out!"
+SC_235:368	"That Katse! He's gotta be makin' fun of us. Dang it."
+SC_235:435	"Everyone..."
+SC_235:494	"My good news is simply this.
+SC_235:515	The head of the UE Facility and one of your friends are now our guests."
+SC_235:575	"What?!"
+SC_235:598	"Hold on, is that true? Maybe we should ask Dr. Nambu."
+SC_235:652	"Damn you! Give me back my Sis!"
+SC_235:687	"Oh no! They got us."
+SC_235:721	"I could not tell you during the battle, but it is true. Galactor has captured Dr. Shiratori and Jun."
+SC_235:829	"I know where the UE Facility is now. You will hand it over like good children.
+SC_235:866	Give me the blueprints as well, and that is all I ask, my friends."
+SC_235:918	"Damn you, Katse! We'll never hand over the UE Facility!"
+SC_235:962	"Just our luck. It's that or their lives, right?!"
+SC_235:1012	"Damn you! Give me back my Sis!"
+SC_235:1158	"Nambu is to bring the blueprints, alone. If the Science Ninja Team shows up, I'll slaughter the lot of you!"
+SC_235:1205	"You will get all three back when you hand over the UE Facility. A generous offer, no? Ha ha ha!"
+SC_235:1256	"I shall send a plane for Nambu. Come to point 116-107, alone. Any tricks, and I blow up the plane! Hah ha ha!"
+SC_235:1342	"I have heard Katse's terms. Return to base for now. We will hold a council."
+# --- SC_236
+SC_236:90	"I sent Jun as a bodyguard, alone. The blame for this lies with me, too. I am sorry."
+SC_236:197	"We must not lose Dr. Shiratori or Jun, whatever happens."
+SC_236:227	"It pains me to hand over the UE Facility, but we have no choice but to do as Galactor says."
+SC_236:313	"If the UE Facility falls into Galactor's hands, we may never be able to stop them."
+SC_236:382	"Damn it! We finally have the energy we dreamed of, and we're giving it to Galactor!"
+SC_236:447	"Please, Dr. Nambu! Save Sis! If she dies, I'll be all alone."
+SC_236:521	(What a mess.)
+SC_236:581	"..."
+SC_236:605	"...!"
+SC_236:627	"Lives come first, that goes without saying. I shall go alone, with false blueprints."
+SC_236:673	"But I do not want to give up the UE Facility. I want you to slip into Galactor's base in secret and rescue the two of them."
+SC_236:753	"Do we really have to hand it over?!"
+SC_236:792	"So, what do we do?"
+SC_236:822	"I'm sorry for Dr. Shiratori and Jun, but we may have to blow them up along with the base."
+SC_236:881	"Joe! That's horrible! You'd just let Sis die?!"
+SC_236:1047	"Bring the two of them out with you. Do not worry about me."
+SC_236:1093	"But what will happen to you, Doctor?!"
+SC_236:1167	"We'll rescue you too, Doctor. I promise."
+SC_236:1192	"So that's the plan. All right, now I'm fired up."
+SC_236:1227	"Sis, Dr. Shiratori and Dr. Nambu. I'll rescue every one of 'em, just you watch!"
+SC_236:1286	"All righty! Time to raise a ruckus!"
+SC_236:1314	"Ryu, stand by in the God Phoenix. We'll call you as soon as we've rescued Dr. Shiratori and Jun."
+SC_236:1375	"Standby again? I never get a turn."
+SC_236:1403	"We're going to rescue all three. But if anything goes wrong, come at once and save at least those two. I'm counting on you, Ryu."
+SC_236:1473	"All righty, got it. Just call me, and I'll come chargin' into Galactor's base any time."
+SC_236:1533	"Do you know where the enemy base is?"
+SC_236:1565	"Katse's such a dope. He called us on the God Phoenix, so we know exactly where he is!"
+SC_236:1627	"Very good. I will gain you as much time as I can. Good luck, everyone."
+# --- SC_240
+SC_240:80	Ken, Joe and Jinpei watched Galactor's secret base from the sea.
+SC_240:125	Dr. Nambu would soon arrive, too, on the plane Galactor had sent.
+SC_240:161	They had to rescue Dr. Shiratori and Jun without a moment to lose.
+SC_240:256	"There's no time. Let's decide where to go in."
+SC_240:300	"Wouldn't we stand out on the beach?"
+SC_240:337	"Let's go straight up the beach. Come on, move."
+SC_240:380	"Brr, it's cold. Bet it's a lot warmer in Galactor's base."
+SC_240:449	"The cliff on the right looks like a hard climb, but we might get in without being seen."
+SC_240:503	"Then how about the pier on the left? Doesn't look well guarded. That pier's just for show, I bet."
+SC_240:585	"I don't like the cliff. I'm no good at climbing up high places."
+SC_240:638	"Yeah, they'd spot us easy on the beach."
+SC_240:689	"I'm not sure about the pier. I have a feeling someone's there."
+SC_240:751	"Then let's climb the cliff."
+SC_240:784	"Make up your minds."
+SC_240:809	"Let's not take the pier. Somebody might come."
+SC_240:846	Where do you want to get in?
+SC_240:859	1. The pier
+SC_240:867	2. The beach
+SC_240:875	3. The cliff
+SC_240:914	"There is someone. Guards, maybe?"
+SC_240:946	"Can't see too well from here, but we better not."
+SC_240:989	"Who cares? There aren't many. I'll go and take them all out."
+SC_240:1041	"Wait. I don't want any trouble here. Let's look for another place."
+SC_240:1078	Get in from here?|(Yes / No)|
+SC_240:1123	"I thought so. There's nowhere to hide on the beach. If they see us, we're done for."
+SC_240:1166	"There's nobody there. It's fine."
+SC_240:1196	"Isn't this okay, Big Brother? If we run to the woods, they'll never see us."
+SC_240:1242	Get in from here?
+SC_240:1287	"That's pretty high. The climb alone will take a while. Will you be all right, Jinpei?"
+SC_240:1335	"I don't wanna climb. What if I slip halfway up?"
+SC_240:1373	"Quit whining and start climbing."
+SC_240:1446	The three tried to get in from the pier. But the figures there were Galactor soldiers on guard.
+SC_240:1490	...
+SC_240:1495	The three noticed them just in time. They turned back to look for another way in.
+SC_240:1553	The three tried to get in from the beach. But the beach was full of land mines.
+# --- SC_241
+SC_241:55	"We made it to the top. Now how do we sneak into the base?"
+SC_241:140	"We can't use the front door, but is this really a way in? Will you go, Jinpei?"
+SC_241:204	"Jinpei, you go first and scout the place."
+SC_241:257	"Big Brother, can't we get in through this air vent?"
+SC_241:290	"Leave it to me. I'll be right back."
+SC_241:383	"I wonder if Jinpei's all right alone. Maybe I should have gone with him."
+SC_241:423	"Relax. He's a quick little guy, he'll be fine."
+SC_241:450	"Besides, they've got Jun, so he wants to show what he can do. Let him have his moment."
+SC_241:512	"You're right. I always think of Jinpei as a child, but he's really grown up."
+SC_241:571	"That's because the one who raised him has her act together. A bit too much, if you ask me."
+SC_241:623	"I hope Jun is safe, too. Jinpei must be worried sick about what might happen."
+SC_241:679	"You're the one who's worried sick, Ken."
+SC_241:708	"I guess so. I am worried."
+SC_241:733	"We worry about Jun, but for the Earth, Dr. Shiratori probably matters more."
+SC_241:796	"It's the same thing. Jun, Dr. Shiratori, Dr. Nambu: we have to bring all of them back safely."
+SC_241:856	"Yeah. Anyway, we do what we have to do."
+SC_241:934	"Jinpei, you're safe. Thank goodness."
+SC_241:968	"What's it like in there?"
+SC_241:1013	"Sorry to keep you waiting, gentlemen. I got the whole place figured out."
+SC_241:1055	"Ahem! Allow me to explain.
+SC_241:1073	On the first floor there's just a room for the soldiers, a computer room, a hall and an elevator."
+SC_241:1142	"Huh. Smaller than I thought."
+SC_241:1169	"The vents don't go to the basement. We gotta take the elevator to get down there."
+SC_241:1230	"Good work. Let's get in there, too."
+# --- SC_242
+SC_242:29	"Where should we look?"
+SC_242:45	1. Computer Room
+SC_242:58	2. Hall
+SC_242:67	3. Elevator
+SC_242:79	4. Soldiers' Room
+# --- SC_243
+SC_243:54	"This is the computer room."
+SC_243:169	"I don't see them. Let's look elsewhere."
+SC_243:204	"No Jun here, and no Dr. Shiratori."
+SC_243:259	"Sis isn't here."
+SC_243:291	"Once we've got everybody out, let's smash this place up and go home."
+SC_243:328	"If there's time for that."
+SC_243:481	"Look! There's Dr. Shiratori!"
+SC_243:514	"What's she doing in here?"
+SC_243:542	"Galactor must be questioning her about the UE Facility's secrets."
+SC_243:592	"I hope the doctor's okay."
+SC_243:615	"If she talks, it's all over. Let's get her out, quick."
+SC_243:659	"No, wait. Jun comes first. If we stir things up, rescuing her will be much harder."
+SC_243:704	"As soon as we have Jun, we'll come back here."
+SC_243:764	"Good, Dr. Shiratori's there."
+SC_243:793	"Hurry, or they'll catch on."
+SC_243:821	"Doctor, I'm so sorry."
+SC_243:848	"I'll take off the grating."
+SC_243:1043	"Ryu, can you hear me? We've rescued Jun and Dr. Shiratori."
+SC_243:1081	"That's great! The plane just landed, so Dr. Nambu's headin' your way right now."
+SC_243:1144	"Good, we're in time. Come to the hall on the first floor. Now we rescue Dr. Nambu."
+SC_243:1201	"Got it. But how do I get in?"
+SC_243:1235	"Just drive the God Phoenix up to the front door. They know we're here by now anyway."
+SC_243:1302	"Yup."|(Now that's what I call a rough rescue plan.)
+SC_243:1342	"Let's save Jun first."
+# --- SC_244 (the soldiers are hard to hear)
+SC_244:69	"This is the hall."
+SC_244:180	"No one here. Let's look elsewhere."
+SC_244:230	"What's this place for?"
+SC_244:261	"Hold it. Galactor's coming."
+SC_244:299	"It's like a lobby. I bet this is where the soldiers line up."
+SC_244:363	"Let's watch them."
+SC_244:452	"They're on patrol. Let's go check their room."
+SC_244:487	"Can you hear? They're talking."
+SC_244:520	"Nambu will ... here any ... The Science ... may ... too. Be ... ful."
+SC_244:572	"Who ... if the ... Team comes? Once we ... blueprints, we ... them all, except ..., right?"
+SC_244:635	"Yeah, that's ... it. Is every ... here?"
+SC_244:670	"Yeah, all lined up in ..."
+SC_244:703	"The other posts will be a bit ... on guards, but it can't be helped."
+SC_244:745	"I guess so."
+SC_244:790	"This is bad. We have to hurry."
+SC_244:819	"Sounds like there are hardly any guards outside the hall. At least that's lucky."
+SC_244:866	"Is Dr. Shiratori safe? I'm worried. We have to get her out, quickly."
+SC_244:911	"They said they'd kill everybody."
+SC_244:940	"Dr. Nambu is here."
+SC_244:1041	"If we get Dr. Nambu out, the mission's a success."
+SC_244:1079	"I just hope Ryu gets here at the right moment."
+SC_244:1118	"This is a little scary. I've never done anything like it."
+SC_244:1160	"When Ryu comes, we jump out."
+SC_244:1192	"Please wait here, Dr. Shiratori."
+SC_244:1227	"Good luck, Jun. I'll be cheering you on from here."
+SC_244:1268	"Hey, cheer for me, too!"
+SC_244:1302	"Of course I will. Good luck, Jinpei."
+# --- SC_250
+SC_250:75	"This is the elevator hall."
+SC_250:126	"Is it safe to use the elevator?"
+SC_250:165	"Let's go down to the basement."
+SC_250:211	"This looks like the only way down, but..."
+SC_250:264	"The Galactor guys use some kinda card when they get in the elevator."
+SC_250:352	"So without a card, we can't go down..."
+SC_250:394	"They shouldn't have noticed us yet. It would be stupid to get caught here. Let's think of another way."
+SC_250:468	"Do we grab a Galactor and take his card?"
+SC_250:513	"We shoulda brought Ryu. He coulda forced the elevator door open."
+SC_250:577	"With this card, we can go down."
+SC_250:609	Go down to basement level 1?|(Yes / No)|
+# --- SC_251
+SC_251:79	"So this is their room."
+SC_251:121	"I can't see them from here, but I hear them talking. There's nothing we can do."
+SC_251:175	"Doesn't look like Jun's here. Let's try elsewhere."
+SC_251:212	"I don't think Sis was here before, either."
+SC_251:276	"I don't hear any voices. Did they all go to the hall?"
+SC_251:329	"Jun's not here. Let's try elsewhere."
+SC_251:366	"Can't we take a little look around?"
+SC_251:395	"Forget it. The hostages come first. And I'm no snoop."
+SC_251:434	Search the room?|(Yes / No)|
+SC_251:522	"Did you find anything?"
+SC_251:551	"Jun wouldn't be in a place like this. We'd better leave before they find us."
+SC_251:606	"There's nothing here. Let's clear out before they come back."
+SC_251:652	"Looks like there's no trace of Sis here."
+SC_251:710	"Well spotted. From now on, Jinpei does all our searching."
+SC_251:755	"What do you know, snooping's not so bad. All right, let's clear out."
+SC_251:808	"Got it! This is the elevator card."
+SC_251:851	"All right! Am I good or what? Heh heh!"
+SC_251:889	"Anything else to pick up? Too bad, sounds like they're coming back. Let's leave it."
+# --- SC_252
+SC_252:42	"Basement level 1."
+SC_252:113	"Is Jun on this level?"
+SC_252:143	"Whether we find Jun or they find us, I'm going to raise some hell. Just so you know."
+SC_252:213	"There's three doors."
+SC_252:233	Where do you want to look?
+SC_252:262	3. Room C
+SC_252:271	4. To the 1st floor
+# --- SC_253
+SC_253:79	"That's a hell of a lot of weapons. If Galactor makes all this, we may not stand a chance."
+SC_253:163	"What do you mean, Joe?"
+SC_253:191	"I don't think they make all their mecha and weapons themselves. Someone's backing them. That's who we should crush."
+SC_253:269	"Someone? But who?"
+SC_253:297	"Who knows? People from Earth, or from space, or some big-time crook somewhere.
+SC_253:333	Arms dealers too, for sure. But I don't have a clue."
+SC_253:379	"It really is a lot. We have to do something about this."
+SC_253:428	"Let's put my time bomb in here before we go. It'll blow the whole base to bits!"
+SC_253:515	"Stop chattering. The base can wait. We have to find Jun, fast."
+SC_253:574	"Won't work. The ammo here has safety devices. Your time bomb wouldn't even make fireworks."
+SC_253:646	"Gotcha, Joe. I knew about the safety devices.
+SC_253:680	I was just testing if you'd notice!"
+SC_253:716	"Oh, were you? Good thing we both noticed, then."
+SC_253:773	"Hey, did you hear that? What was that sound?"
+SC_253:807	"I didn't hear anything."
+SC_253:835	"No, there was a weird sound. What is it? Probably the room next door. Let's go see."
+SC_253:961	"There, I heard it again."
+SC_253:988	"What the hell is that?"
+SC_253:1014	"It sounds like something moving."
+SC_253:1042	"Never mind that, we gotta rescue Dr. Shiratori!"
+# --- SC_254
+SC_254:53	"Sis!"
+SC_254:72	"All right, let's go!"
+SC_254:212	"I'm glad you're safe."
+SC_254:240	"You had us worried."
+SC_254:285	"I'm sorry..."
+SC_254:314	"I made you all worry. I'm fine now. What happened to Dr. Shiratori?"
+SC_254:371	"You sure had us worried. I worked my tail off to rescue you, Sis!"
+SC_254:435	"We know where she is, but after that fight, they'll be on the alert.
+SC_254:469	We have to get her out right away. Let's hurry to the computer room."
+SC_254:516	"Thank goodness. She's safe."
+SC_254:541	"Don't relax yet. Dr. Nambu gets here soon, too."
+SC_254:581	"Why is Dr. Nambu coming?"
+SC_254:608	"Those dirty rats! They said it's your lives, or the UE Facility and its blueprints."
+SC_254:680	"What?! Dr. Nambu is in danger, too, because of me..."
+SC_254:727	"Come on, let's hurry. What do we do with these guys?"
+SC_254:760	"Let's tie them up for now. That should buy us a little time."
+SC_254:820	"We're done with this place, aren't we?"
+# --- SC_255
+SC_255:83	"I wonder what they use this room for."
+SC_255:134	"I don't know."
+SC_255:158	"Forget it."
+SC_255:183	"What could it be?"
+SC_255:251	"I don't know what this room is for."
+SC_255:313	"Look at this. A switch shaped like a hand. Shall I touch it?"
+SC_255:354	"It's just a room, isn't it?"
+SC_255:375	Press your hand against it?|(Yes / No)|
+SC_255:413	"Let's not. Rescuing Dr. Shiratori comes first."
+# --- SC_256
+SC_256:83	"Welcome, Dr. Nambu. You did bring the blueprints, I trust?"
+SC_256:124	"They are here. But will you really release the hostages?"
+SC_256:172	"Never you fear. Now give me the blueprints."
+SC_256:203	"First release Dr. Shiratori and Jun."
+SC_256:232	"First give me the blueprints."
+SC_256:255	"Not until I know the two of them are safe."
+SC_256:283	"Hand them over quietly! You are in no position to bargain."
+SC_256:323	"Hmm... Here are the blueprints. Take them!"
+SC_256:357	"Oho! So these are the blueprints of the UE Facility."
+SC_256:390	"Now release the two of them."
+SC_256:414	"Dr. Shiratori must first tell me that these are genuine. After that, she will be working for Galactor."
+SC_256:475	"We need her to run the UE Facility, you see. As for you, Dr. Nambu, you will die here."
+SC_256:533	"What?! That was not our agreement!"
+SC_256:560	"Agreement? When did you and I ever agree on anything? Ha ha! Do not underestimate me."
+SC_256:673	A Feather Shuriken strikes Katse's right shoulder!
+SC_256:713	"While evil walks the world, the White Eagle soars up from the depths of hell: Gatchaman of the Science Ninja Team!"
+SC_256:767	"Kidnapping two women. You really are rotten to the core."
+SC_256:807	"It's payback time. Prepare yourself!"
+SC_256:842	"Hey, Katse! How dare you kidnap my Sis?! You're not gettin' out of here alive!"
+SC_256:900	"Well now, been a while since I got to raise a ruckus."
+SC_256:938	"Curse you, Science Ninja Team, again! Where did you sneak in?! Oh, just shoot them, shoot them, shoot them!!"
+# --- SC_260
+SC_260:81	"Curse you, Science Ninja Team! Remember this! I will have my revenge!"
+SC_260:184	"We have to get the doctors home safely. Forget about him."
+SC_260:231	"You sure? Let him get away now and he'll just cause more trouble."
+SC_260:283	"We can't very well go after him now."
+SC_260:325	"Who cares about Katse? I wanna blow up this base before we go."
+SC_260:375	"That Berg Katse's run off again. What do we do, Ken?"
+SC_260:421	"Forget about him. Come on, let's get out of here."
+SC_260:489	"I hate to let him go, but let us withdraw for now. Well done, everyone."
+SC_260:551	"I have the Red Impulse squadron standing by so that we can leave safely. Let us go."
+SC_260:637	"I won't forget this base. And as for Katse, next time I see him, he'll pay for this!"
+SC_260:708	"When we found Dr. Shiratori in the computer room, I figured she'd already told them everything."
+SC_260:780	"That's Dr. Shiratori for you. Galactor is no match for her."
+SC_260:830	"I'm so glad you're all safe, Sis, Dr. Shiratori and Dr. Nambu!"
+SC_260:874	"Thank you, everyone. I am glad we are all safe."
+SC_260:910	"You saved me. I told Galactor nothing but lies about the UE Facility, you know. Hee hee."
+SC_260:1003	"All's well that ends well."
+SC_260:1033	"Now, let's go home."
+# --- SC_261
+SC_261:72	"Don't let them get away. After the God Phoenix! Launch the Digger Wasp Mecha!"
+SC_261:195	"Dr. Nambu and Dr. Shiratori are on board. We have to fight carefully."
+SC_261:245	"See? We should've gone after Berg Katse and wrung his neck.
+SC_261:284	As long as he's alive, he'll do this again and again."
+SC_261:328	"They never give up, do they? Let's finish them off."
+SC_261:369	"All right! Let's smash that mecha as a goodbye present."
+SC_261:417	"Look, somethin's chasin' us. Never thought they'd let us go home in peace, anyhow. Sheesh."
+SC_261:491	"Do not worry about us, everyone. Do your utmost."
+SC_261:536	"This is my first real battle with Galactor. A valuable experience. Do your best, everyone."
+SC_261:592	"Mine, too. I'll hold on tight, so good luck, everyone."
+SC_261:690	"Curse you, curse you, Gatchaman! I won't forget this!"
+# --- SC_262
+SC_262:53	"You have failed."
+SC_262:73	"I am terribly sorry, sir."
+SC_262:97	"No matter. I expected nothing of you. The title of Leader Z will have to wait. Ha ha ha."
+SC_262:155	"....."
+SC_262:174	"Listen. I will give you one more chance. Destroy the UE Facility.
+SC_262:211	The humans must not have this new energy!"
+SC_262:240	"Let the humans die out, every last one, in the filth they have made."
+SC_262:287	"As you wish, Leader X. But what will become of our men, and the energy for our mecha?"
+SC_262:350	"Galactor can live with pollution."
+SC_262:376	"Energy for mecha? Hmph. Once the humans have died out, I will have no need of your useless mecha!"
+SC_262:441	"Y-Yes, sir. I beg your pardon."
+SC_262:475	"And that woman, Shiratori. Find her and kill her. What she told us about the UE Facility was all nonsense."
+SC_262:543	"I had the very same thought. I shall see to it at once."
+SC_262:586	"Get to it! You are very close to being Leader Z."
+SC_262:707	The UE test facility, which had nearly fallen into Galactor's hands, would soon be complete.
+SC_262:750	Mankind's future depended on it.
+SC_262:782	Fearing an attack by Galactor, Dr. Nambu sent the Science Ninja Team to guard the facility.
+SC_262:828	But Galactor's plan to destroy the UE Facility was already under way.
+SC_262:882	"Now, everyone, I want you to guard the facility with all your might."
+SC_262:913	"With the data from the test facility, we can complete the new energy inside Crescent Base."
+SC_262:973	"I am counting on you."
+SC_262:988	"Each of you will stand guard in your own mecha."
+SC_262:1103	"All right, I'll...
+SC_262:1114	Where will you patrol?
+SC_262:1129	1. Patrol the land
+SC_262:1140	2. Patrol the sea
+SC_262:1151	3. Patrol undersea
+SC_262:1162	4. Patrol the sky
+SC_262:1208	"Me, I'll...
+SC_262:1311	"I'm going to...
+SC_262:1416	"I'm gonna...
+SC_262:1521	"Reckon I'll...
+SC_262:1629	"Surely you cannot do that?"
+SC_262:1675	"Very good. The Red Impulse squadron is ready to scramble. They will come to your aid at any time."
+SC_262:1733	"Science Ninja Team, gather! Launch the God Phoenix!"
+# --- SC_263
+SC_263:68	The Science Ninja Team split up near the UE test facility and stood guard, each in their own mecha.
+SC_263:280	"Patrolling the sky north of the UE test facility. All clear."
+SC_263:443	"Patrolling the land south of the UE test facility. All clear."
+SC_263:602	"Patrolling the sea near the UE test facility. All clear."
+SC_263:763	"Patrolling the sea floor east of the UE test facility. All clear!"
+SC_263:961	"Patrollin' the sea floor west of the UE test facility. All clear here."
+SC_263:1174	"The sea's nice and quiet. Don't reckon Galactor's comin' around any time soon."
+SC_263:1357	"Patrolling the sky east of the UE test facility. All clear."
+SC_263:1391	"Stay sharp, Ryu. Galactor will come after this facility for sure. Keep your eyes open."
+SC_263:1571	"Patrolling the land west of the UE test facility. All clear."
+SC_263:1910	"Patrolling the sea floor south of the UE test facility. All clear!"
+SC_263:2071	"If you're coming, Galactor, come to the great Jinpei! I'll finish you off with one shot."
+SC_263:2259	"Patrollin' the sea floor north of the UE test facility. Nothin' here at all."
+SC_263:2448	"Patrolling the sky south of the UE test facility. All clear."
+SC_263:2789	"Here they come. Galactor. A whole army this time, huh? They're gathering in the woods to the west. Get over here!"
+SC_263:3200	"Patrolling the sea floor south of the UE test facility. I bet Galactor's scared of me!"
+SC_263:3397	"Patrollin' the sea floor east of the UE test facility. All clear."
+SC_263:3428	"Hey, Jinpei, don't you let Galactor finish YOU off with one shot. If you see 'em, you call me right quick."
+SC_263:3601	"Shut up, Ryu. Who needs you?"
+SC_263:3781	"Patrolling the sky west of the UE test facility. All clear."
+SC_263:3944	"They can come in droves, they're still pushovers. Back to patrolling."
+SC_263:3985	"Patrolling the land south of the UE test facility. No Galactor here."
+SC_263:4328	"Galactor mecha sighted! Everyone, let's combine! And send an urgent call to the Red Impulse squadron!"
+SC_263:4699	"Patrollin' the sea floor east of the UE test facility. All clear here."
+SC_263:5070	"All right, back to base."
+SC_263:5209	"Patrolling the land east of the UE test facility. All clear. How long are we going to keep this up?"
+SC_263:5380	"Patrolling the sea near the UE test facility. All clear. I'm getting a little tired."
+SC_263:5461	"Patrolling the sea floor south of the UE test facility. All clear. Maybe they're not coming back."
+SC_263:5651	"Patrollin' the sea floor east of the UE test facility. All clear. Ugh, I'm so hungry I can't go on."
+# --- SC_270
+SC_270:70	The Science Ninja Team had met Galactor's attack and saved the UE Facility.
+SC_270:105	The five were back from guard duty and taking a short rest at Crescent Base.
+SC_270:149	But a faint sense of futility weighed on them all.
+SC_270:243	"Is it right to just go on standing guard? I don't know, either."
+SC_270:304	"Listen, everyone. How long do we mean to go on guarding the UE Facility?"
+SC_270:343	"There's no end to it if we only defend. Unless we hit their base, this will never be over."
+SC_270:437	"Joe is right, but going back into that base? They'll be on their guard now. It would be a hard mission."
+SC_270:515	"That base may not be their headquarters, but if we destroy it, it should keep them quiet for a while."
+SC_270:587	"Let's do it! Let's blow their armory sky-high."
+SC_270:633	"The ammo in there has safety devices. I told you it won't work."
+SC_270:681	"Maybe not with my Clackers. But I bet it would with a stronger bomb."
+SC_270:751	"That place don't look like Galactor's headquarters. Even if we wreck it, won't they just keep on comin'?"
+SC_270:873	"I know how you all feel. But..."
+SC_270:913	"All right, let's talk to Dr. Nambu."
+SC_270:946	"We're the Science Ninja Team. Sneaking in is what we're made for. There's nothing hard about it."
+SC_270:1018	"All we need is the data from the UE test facility, right? Then just confusing the enemy should help."
+SC_270:1097	"If the armory's no good, how about this? Their mecha come from that base. Let's bomb the mecha energy!"
+SC_270:1169	"Yeah, that could work. As long as we smash that base to pieces."
+SC_270:1238	"Sneakin' in's fine, but I'd like us to figure out how to get out first."
+# --- SC_271
+SC_271:64	"I understand. We cannot go on standing guard and doing nothing else."
+SC_271:117	"Attack is the best defense. This will be even harder than last time, but I wish you every success."
+SC_271:259	"I can't wait around forever."
+SC_271:290	"This time Berg Katse won't get away."
+SC_271:329	"Get ready, Katse! The great Jinpei's comin' to raise a ruckus."
+SC_271:371	(Huh? Ain't we gonna plan how to get home? What'll become of us?)
+SC_271:425	"The Red Impulse squadron will be ready to scramble. They will come to your aid at any time."
+SC_271:489	"Science Ninja Team, gather! Launch the God Phoenix!"
+SC_271:600	"Then take three days off. Dr. Shiratori has been wanting to see you. She would like to thank you."
+SC_271:657	"I hear you invited her to Jun's cafe. I will let her know that she can go. Dismissed."
+# --- SC_272
+SC_272:65	Customer
+SC_272:73	This is Snack J, the cafe Jun runs. The Science Ninja Team was enjoying its first break in a long time.
+SC_272:202	"Sending Jinpei to look for Ryu was priceless. He could have just called him on his bracelet,
+SC_272:249	but there he was, running all over the place. In spirit, at least, he's fit to be our future leader."
+SC_272:309	"That's mean, Big Brother. I'm gonna get you for that!"
+SC_272:355	"Oh, here comes Dr. Shiratori."
+SC_272:420	"When they got Jun and Dr. Shiratori, I was worried, too. But Ken here was worse than worried. He was a wreck."
+SC_272:496	"Well, sure. You were thinkin' the whole time you shoulda gone instead of Sis, weren't you, Big Brother?"
+SC_272:572	"Hey, you two, stop teasing me. As your leader, I was, um... concerned, you know..."
+SC_272:651	"By the way, Jinpei. You did study while I was away, didn't you?"
+SC_272:702	"Well, y'see, I was so busy servicing the God Phoenix, there was no time. Sorry! Don't tell Dr. Nambu."
+SC_272:776	"Honestly! Then no more time off. You'll spend the next two days studying."
+SC_272:821	"No fair, Sis! D'you know how hard the great Jinpei worked to rescue you? You just don't get it."
+SC_272:899	"But man, chargin' into the enemy base and makin' Katse run for it, that felt great!"
+SC_272:959	"And you wanted to blow up the base as well, right? Too bad. But you may get your wish soon."
+SC_272:1034	"Anyhow, I'm glad everybody's safe. Now I can eat in peace."
+SC_272:1091	"Listen to him! You eat the same amount, worried or not."
+SC_272:1141	"What? That ain't so. When they had Jun, I could only get down three bowls of rice."|
+SC_272:1236	"Dr. Shiratori, I'm so glad you're safe."|
+SC_272:1272	"Well, now that I get a good look at her, she's a real beauty."|
+SC_272:1312	"Dr. Shiratori, how nice of you to come. Today we'll treat you to a feast."|
+SC_272:1367	"Doctor! You came to try my cooking, right? I wanted to see you, too."|
+SC_272:1428	"Aw, I didn't do nothin'. No need to thank me, you'll make me blush."|
+SC_272:1479	"Hello. I see you're all here. Thank you so much for saving me. I came because I wanted to tell you all."
+SC_272:1581	"Now, then..."
+SC_272:1606	"Let's dig in."
+SC_272:1632	"Delicious!"
+SC_272:1661	"Come on, let's eat!"
+SC_272:1686	"Yes. I'm sorry to do this over a meal, but I'd like to hold a council, too. Is that all right?"
+SC_272:1738	"Fine by me. Makes the food taste better."
+SC_272:1781	"Dr. Shiratori, we're gonna go blow up the base where they locked you up."
+SC_272:1832	"How exciting."
+SC_272:1858	"Munch, munch... Mmm, now this is good."
+SC_272:1923	"Please don't mind me. Go ahead and start your council."
+SC_272:1973	"By the way, there were soldiers at that base dressed just like you, only in black. Did you know?"
+SC_272:2038	"I've never heard of that. We'll look into it when we get there."
+SC_272:2083	"Now, about getting in. Will the same trick work twice?"
+SC_272:2125	"Relax. This is Galactor we're talking about. They're dumb enough."
+SC_272:2168	"There doesn't seem to be another way, so we'll do the same again. Then the problem is getting out."
+SC_272:2224	"We don't know where yet, but we'll be planting a bomb, right? The trick is the timing of our escape."
+SC_272:2286	"What if it's not a time bomb, but remote control? My Clackers aren't strong enough, though."
+SC_272:2353	"Good idea, Jinpei. I can have our engineers prepare a powerful remote-control bomb right away."
+SC_272:2412	"Yahoo! You can always count on Dr. Shiratori!"
+SC_272:2452	"Now it looks like we'll get outta there in one piece."
+SC_272:2490	"Then please get us that bomb, Doctor."
+SC_272:2529	"Good. We go in the same way, plant the remote-control bomb and get out. Let's do our best, everyone."
+SC_272:2587	"Are you open?"
+SC_272:2607	"Oh, I'm sorry. We have a private party today."
+SC_272:2644	"I see. I'll come another time."
+SC_272:2662	"Oh? Aren't you Dr. Shiratori?"
+SC_272:2692	"Yes? Have we met? Are you from the laboratory?"
+SC_272:2754	"Doctor!"
+SC_272:2771	"What?"
+SC_272:2788	"Dr. Shiratori!"
+SC_272:2807	"Aaah!"
+SC_272:2825	"What in the...!"
+SC_272:2844	"He's getting away! After him!"
+SC_272:2920	"Don't chase him. He's one of Galactor's."
+SC_272:2945	"They mustn't find out about us. Never mind him, help the doctor."
+SC_272:2994	"There's no helping her. She's dead."
+SC_272:3033	"Doctor! Hold on! Please!"
+SC_272:3067	"Waaah! Don't die! Please don't die!"
+SC_272:3103	"Oh, Lord. This is just too cruel."
+SC_272:3159	"Damn you, Galactor! Why would you go this far...?"
+SC_272:3224	"Those bastards. I'll never forgive them for this."
+SC_272:3265	"Let's go, right now. I can't sit still anymore. I'll crush Katse and his whole base."
+SC_272:3333	"It's horrible. Why did Dr. Shiratori have to be killed?"
+SC_272:3380	"Damn them! Damn them! Waaah!"
+SC_272:3422	"Dang it! Now I'm mad! They're gonna pay for this!"
+# --- SC_273
+SC_273:98	Without stopping to rest, the five of the Science Ninja Team set out for the enemy base.
+SC_273:135	But they were plainly exhausted.
+SC_273:164	"Jun, are you sure the remote-control bomb will work?"
+SC_273:204	"Trust me. It's perfect."
+SC_273:229	"So you finally get to plant that bomb of yours. Good for you, Jinpei."
+SC_273:279	"With a time bomb, we might not get out in time. But will this set off the missiles in the armory?"
+SC_273:349	"Won't know till we try. Look, we're close to the base. Better dive around here."
+SC_273:411	Dr. Shiratori had been murdered by Galactor. With a rage they could not hold back, the Science Ninja Team set out.
+SC_273:571	"Everyone, wait a moment."
+SC_273:589	"Our goal is to destroy the Galactor base."
+SC_273:617	"Dr. Shiratori's murder is a terrible shock, but anger alone won't make this mission succeed."
+SC_273:669	"We destroy the base and protect the UE Facility. That's how we can repay Dr. Shiratori."
+SC_273:712	"I need you all to calm down."
+SC_273:744	"I'm going to finish Katse off!"
+SC_273:779	"Dr. Shiratori... It felt like I'd found a mother. It's so cruel."
+SC_273:835	"I'll get revenge, even if it kills me!"
+SC_273:876	"I'm so mad I could cry."
+SC_273:978	"Thank you all for understanding. We are the Science Ninja Team. Let's rise above our grief and make this mission succeed!"
+SC_273:1059	"You're right. Let's cool our heads."
+SC_273:1096	"I understand. I'll put Dr. Shiratori out of my mind until this is over."
+SC_273:1143	"Yeah. If we pull this off, nobody'd be happier than Dr. Shiratori."
+SC_273:1201	"Don't you worry. That's what I was thinkin', too. I'll do my part."
+# --- SC_280
+SC_280:92	"This air vent's a mite tight for me."
+SC_280:128	"They really are dumb. Looks like they never figured out how we got in last time."
+SC_280:193	"If you need a guide, I'm your man."
+SC_280:225	"Everyone, be very careful. It could be a trap."
+SC_280:278	"Where do we go?"
+SC_280:381	They came to the computer room.
+SC_280:422	"We're here to blow up the base. For now, there's nothing for us in this room."
+SC_280:473	"We're blowing up the whole base. No point in wrecking a computer."
+SC_280:580	"It looks like we won't get anywhere until we do something about this computer."
+SC_280:636	"Let's just smash it."
+SC_280:664	"Let me see what I can do."
+SC_280:704	"You're on, Sis."
+SC_280:734	"This is beyond me. It's up to you, Jun."
+SC_280:798	"Can you do it, Jun?"
+SC_280:823	"I'll keep an eye out for Galactor."
+SC_280:888	"Give me a moment."
+SC_280:930	"Just a little longer."
+SC_280:970	"Will you please be quiet?"
+SC_280:1010	"It's no good. I can't use it without the password."
+SC_280:1051	"You can do it, Sis."
+SC_280:1082	"We're countin' on you, Jun."
+SC_280:1130	"If we destroy this, there's no telling what will happen..."
+SC_280:1181	"It won't work, right, Jun? Then all we can do is smash it."
+SC_280:1248	"What should I do?"
+SC_280:1274	"What do we do? I can't decide this."
+SC_280:1312	"So how about we turn off the power?"
+SC_280:1344	"I just told you, I can't get it to do anything."
+SC_280:1381	"No, Sis, I mean cut the power line."
+SC_280:1420	"What? Then the doors might not open at all."
+SC_280:1460	"You never know till you try."
+SC_280:1495	"Well? What're we gonna do?"
+SC_280:1521	Cut the power line?|
+SC_280:1561	"Then let's think of something else."
+SC_280:1595	"Let's hope that opened it. All right, let's go see."
+# --- SC_281, 282
+SC_281:60	They came to the hall.
+SC_281:77	"What now? Should we go in?"
+SC_281:103	Go into the room?|(Yes / No)|
+SC_281:158	"Look out, it's Galactor! Go back!"
+SC_281:196	"There's nothing for us here, is there?"
+SC_282:22	They came to the elevator hall.
+# --- SC_283
+SC_283:86	They came to the Galactor soldiers' room.
+SC_283:145	"They're in there, it seems."
+SC_283:176	"They'll be off on patrol soon. Let's go back."
+SC_283:219	"I'd love to pay those men back for what they did."
+SC_283:261	"Let's come back later."
+SC_283:288	"Phew, it's tight in here. I can hardly breathe."
+SC_283:348	"I don't hear any voices. Shall we go in?"
+SC_283:384	"So, is Jinpei going to search the room again? That's his specialty."
+SC_283:423	"Jinpei found the elevator card here, didn't he? I wonder what he'll find this time."
+SC_283:481	"Let's go take a look."
+SC_283:506	"This ain't got nothin' to do with blowin' up the base."
+SC_283:601	"Is there anything here?"
+SC_283:629	"There's nothing. Let's clear out before they come back."
+SC_283:696	"There's nothing here."
+SC_283:725	"Oh, look at this."
+SC_283:751	"Isn't there anything good?"
+SC_283:781	"Come on now, we oughta blow up the base and git on home."
+SC_283:872	"Well! That looks just like our suits."
+SC_283:913	"These black suits seem to be stronger than ours, but I doubt the soldiers have had much training."
+SC_283:971	"Ramming them may work better than a clumsy attack."
+SC_283:1002	"All right, let's search the other rooms."
+SC_283:1036	"I get it. A fake Science Ninja Team. Just what you'd expect from Katse."
+SC_283:1093	"Black Bird Suits. They're for Galactor soldiers."
+SC_283:1134	"Ours are way cooler."
+SC_283:1168	"Them fakes? One body slam from me and they're done for."
+SC_283:1219	"It's a request for time off. Here we are to destroy their base, and they're planning vacations."
+SC_283:1274	"And us workin' without any time off. Say, couldn't we rest here a little?"
+SC_283:1325	Rest here?|(Yes / No)|
+SC_283:1362	"Let's rest, just for a bit."
+SC_283:1424	"All right, let's go."
+# --- SC_284 - 288
+SC_284:30	They came to basement level 1.
+SC_284:42	1. Armory
+SC_284:51	2. Prison Cell
+SC_285:54	"That's a hell of a lot of weapons. Makes me sick to look at."
+SC_285:94	"What do we do? Plant the remote-control bomb here and go home?"
+SC_285:136	"No, it wouldn't work. Some of it would go up, but not enough to take out the whole base."
+SC_285:199	"Then what do we do?"
+SC_285:224	"Take it easy. Let's look around some more."
+SC_285:270	"Hey, there's that sound again. What is it?"
+SC_285:304	"It's the room next door. Let's go see."
+SC_286:31	"There was nothing in this room. I don't even want to think about it."
+SC_287:54	"Last time we left without pressing the button. This time I'll press it."
+SC_287:99	Press the button?|(Yes / No)|
+SC_287:162	"So this whole room is an elevator."
+SC_287:218	"We don't know what that button will do. We can't just go and press it."
+SC_288:38	"Looks like this is basement level 2. What do we do?"
+SC_288:75	1. To basement 1
+SC_288:86	2. Room A
+SC_288:95	3. Room B
+# --- SC_289
+SC_289:84	"This must be where they store the energy for their mecha."
+SC_289:145	"That could be a good idea. Let's try it."
+SC_289:186	"Hey, Jinpei. You can't put a safety device on fuel. This is the place for the bomb."
+SC_289:244	"From here, we could damage the whole base."
+SC_289:306	"Okay, I'm opening the door."
+SC_289:337	"No good. It won't open."
+SC_289:364	"Then let's git it over with."
+SC_289:420	"I doubt they'll let us in that easily."
+SC_289:452	"So what do we do?"
+SC_289:475	"It's locked by the computer. Let's go back, and I'll do something about it."
+SC_289:527	"Aww, and we came all this way."
+SC_289:568	"Ryu, smash it down for us."
+SC_289:594	"Now don't be silly. Not even I can smash this door."
+SC_289:648	"Ain't they gonna spot us sooner or later? We'd best watch out."
+SC_289:717	"Careful, everyone!"
+SC_289:743	"Try pressing that button."
+SC_289:770	"Will it be all right?"
+SC_289:794	"Okay, I'll open it."
+SC_289:823	"My heart's a-poundin'."
+# --- SC_290
+SC_290:103	"See? It opened after all! Heh heh, am I good or what?"
+SC_290:151	"You! The Science Ninja Team!!"
+SC_290:177	"Darn it, they were waiting for us!"
+SC_290:309	"This is a good spot. Plant the remote-control bomb."
+SC_290:355	"Put it where they won't find it."
+SC_290:389	"Is this really the right place?"
+SC_290:442	"Serves you right, Galactor!"
+SC_290:473	"So it's okay to plant it here?"
+SC_290:501	"Them Galactors are pushovers. I ain't knocked down near enough of 'em yet."
+SC_290:552	Plant the remote-control bomb here?|(Yes / No)|
+SC_290:616	"Now let's get out of here."
+SC_290:647	"Yeah, this'll do."
+SC_290:676	"I'll be the one to push the switch, from the God Phoenix."
+SC_290:723	"There. It's all set."
+SC_290:755	"Now all we gotta do is go home."
+SC_290:809	"Wait a moment. Let's look at the other places first."
+SC_290:847	"What? This place is fine."
+SC_290:879	"Maybe the armory would be better after all."
+SC_290:915	"I think it's fine right here."
+SC_290:950	"What, you're callin' it off? Then what'll we do?"
+SC_290:992	"What are you doing? There's nothing for us here."
+# --- SC_291
+SC_291:72	2. Energy Store
+SC_291:177	"What's wrong? Isn't it working?"
+SC_291:214	"This is bad. How do we get out?"
+SC_291:288	"I press the button, but it won't go up. Is it because we cut the computer's power line?"
+SC_291:344	"There's only one place left. Do we go?"
+SC_291:380	"But we came down after we cut the line. It's weird that we can't go up."
+SC_291:447	"I bet they set us up."
+# --- SC_292
+SC_292:114	Joe pressed the button for Room B.
+SC_292:139	"Looks like this one won't open."
+SC_292:191	"This may be the command room. Going in now isn't a good plan."
+SC_292:247	"Isn't Katse in there? Let's get him."
+SC_292:296	"It's a remote-control bomb. We can always come back later."
+SC_292:343	"Katse can go sky-high with the base before he knows what hit him."
+SC_292:418	"Don't go fightin' for nothin'. It only makes you hungry."
+SC_292:458	"Come on, let's plant that bomb and git on home."
+SC_292:516	"We've planted the bomb in the energy store. Now all we have to do is get out, right?"
+SC_292:582	"Katse might get away.
+SC_292:604	Shouldn't we make sure he's finished?"
+SC_292:653	"We shouldn't fight if we don't have to."
+SC_292:714	"I don't care either way."
+SC_292:748	"So what do we do?"
+SC_292:772	"Don't, don't. You'll only get hungry."
+SC_292:807	Go inside?|(Yes / No)|
+SC_292:860	"This one won't open either? Back to the computer room, Sis?"
+SC_292:919	"Never mind. If we hang around, they'll find us. Let's get out now."
+SC_292:994	"This door shouldn't open."
+SC_292:1024	"I bet Katse's waiting for us. Let's go pay him a visit."
+SC_292:1071	"Shall we try it?"
+SC_292:1094	"There's nowhere else to go, so we got no choice."
+SC_292:1134	"This is the only way left. We're like rats in a trap."
+SC_292:1186	Jun pressed the button for the last room.
+# --- SC_293
+SC_293:75	"Oh, so that's how it is. Looks like the whole gang's here."
+SC_293:126	"Science Ninja Team, I have been expecting you."
+SC_293:148	"What nerve, to come strolling back here! I will give you credit for making it this far."
+SC_293:196	"But this is the place where you die."
+SC_293:221	"Black Bird squad, attack!"
+SC_293:294	"How dare you! How dare you do this to me!"
+SC_293:316	"But don't celebrate yet. I have many, many more soldiers. And many more Black Birds, too!"
+SC_293:378	"I'll send as many as it takes to kill you. You will never leave this base alive, mark my words!"
+SC_293:444	"Katse, let me tell you just one thing."
+SC_293:479	"What is it? Speak."
+SC_293:503	"We've planted a time bomb in this base's energy store."
+SC_293:533	"You've cost us a lot of time, so it will go off any moment now."
+SC_293:571	"I never planned to die together with you, but there's no helping it now. I've accepted it."
+SC_293:632	"What?! Where did you put it? Tell me where the time bomb is!"
+SC_293:676	"It's no use. There's no time left."
+SC_293:702	"You! You can stop it, can't you? I'll wait right here, so go and stop it at once!"
+SC_293:759	"No. We'll die right here, together."
+SC_293:792	"Please, I beg you, stop it!"
+SC_293:816	"It's too late. You'd better accept it, too!"
+SC_293:849	"Eeek, curse you! Me, die together with you? Never!"
+SC_293:888	Berg Katse fled through an escape hatch at the back of the command room.
+SC_293:1003	"The way out is over there. Follow him!"
+SC_293:1039	"Come on, hurry! Let's get out!"
+SC_293:1088	"So that was the idea. Nice going, Ken."
+SC_293:1132	"When you said 'time bomb', I wondered what you were talking about."
+SC_293:1175	"That's Big Brother for ya! I got a lot to learn from him."
+SC_293:1218	"You knew Katse'd turn tail. Mighty clever, Ken. It's the soldiers he left behind I feel sorry for."
+# --- SC_294
+SC_294:63	"I'm going to push the switch. Now this Galactor base will be blown to bits."
+SC_294:191	"Jun, I'm sorry, but could you wait a moment?"
+SC_294:233	"Come on, do it. They might come after us again."
+SC_294:285	"What's the matter, Ken? Is something wrong?"
+SC_294:321	"C'mon, do it already! Let's go out with a bang!"
+SC_294:360	"Ahh, we can finally go home. What'll I eat?"
+SC_294:425	"I'd like you to wait just a little longer."
+SC_294:455	"What are you talking about? Just do it."
+SC_294:489	"Why? The remote control is sure to work."
+SC_294:530	"What's up? Why won't you do it?"
+SC_294:565	"Ken, you got somethin' on your mind."
+SC_294:596	"Katse ran away. By now his soldiers must have noticed, and they'll be running, too."
+SC_294:649	"I want to wait until they've gotten out."
+SC_294:685	"So that's it. All right. Let's wait for them."
+SC_294:725	"You're too soft, Ken. How can you lead the Science Ninja Team, talking like that?"
+SC_294:779	"This is Galactor, and I hate 'em. We don't hafta wait for them."
+SC_294:823	"Everyone, listen. Our goal is to destroy the enemy base, isn't it?"
+SC_294:864	"We didn't come here to kill people. Let's wait."
+SC_294:909	"That's our leader for you. You're dead right. Let's wait for 'em."
+SC_294:975	"You sure about this? While you were being soft, somebody came to see us off."
+SC_294:1122	"I'm sorry, everyone. Jun, push the switch."
+SC_294:1167	"Some send-off that was. Come on, let's finish this."
+SC_294:1212	"Roger. Pushing the switch."
+SC_294:1246	"Whew! They just don't give up, do they?"
+SC_294:1282	"And that's the end of it."
+# --- SC_295, 300
+SC_295:55	And so the Science Ninja Team's mission came to an end.
+SC_295:86	But Galactor's evil hand is not gone.
+SC_295:115	A new and mighty enemy may strike the Earth tomorrow.
+SC_295:150	Go, Gatchaman!|Fight, Science Ninja Team!
+SC_300:34	- GAME OVER -
+# --- load menu and the makers' test menu (SC_001)
+SC_001:94	Load Slot 0
+SC_001:106	Load Slot 1
+SC_001:118	Load Slot 2
+SC_001:130	Back to the Menu
+SC_001:160	Loading Slot 0.
+SC_001:176	Slot 0 is loaded.
+SC_001:190	This shows the test menu for saving and loading.
+SC_001:217	Loading Slot 1.
+SC_001:233	This shows the menu for the picture test.
+SC_001:257	Loading Slot 2.
+# --- the original's name plates are wrong here, portrait and words are somebody else's (tools/faces.py; single lines: SPEAKERS in build.py)
+SC_224:15!	Ryu
+SC_260:29!	Jun
+SC_260:35!	Jinpei
+SC_261:12!	Jun
+SC_261:18!	Jinpei
+# --- PASS000: the makers' test scene [never seen in the game]
+PASS000:2	Shiro Yamaoka
+PASS000:10	Yuko Kurita
+PASS000:19	Gracie Kaibara
+PASS000:100	Command 0
+PASS000:109	Command 1
+PASS000:118	Command 2
+PASS000:127	Command 3
+PASS000:136	Command 4
+PASS000:145	Command 5
+PASS000:181	Quit?
+PASS000:195	Showed face 0 at position 0.
+PASS000:215	Showed face 0 at position 1.
+PASS000:234	Removed the face at position 1.
+PASS000:252	Removed the face at position 0.
+PASS000:320	Kurita,|tonight
+PASS000:329	would you|have dinner|with me?
+PASS000:344	Yamaoka, aren't those rather too many line breaks?
+PASS000:372	Can't|be helped,|it's only|a test.
+PASS000:402	Face command 0 was chosen.
+PASS000:421	Face command 1 was chosen.
+PASS000:442	Face command 2 was chosen.
+PASS000:461	Face command 3 was chosen.
+PASS000:480	Face command 4 was chosen.
